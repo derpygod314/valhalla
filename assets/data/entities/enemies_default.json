@@ -1,0 +1,236 @@
+{
+    "biome": "default",
+    "enemies": [
+        {
+            "id": "wolf",
+            "name": "Wolf",
+            "tier": "NORMAL",
+            "biome": "default",
+            "maxHealth": 30,
+            "maxStamina": 3,
+            "alertRange": 2,
+            "rewardRank": 1,
+            "sprite": "textures/entities/wolf.png",
+            "eliteSprite": "textures/entities/wolf_elite.png",
+            "abilities": [
+                {
+                    "id": "wolf_stomp",
+                    "name": "Stomp",
+                    "type": "MELEE",
+                    "damage": 5,
+                    "staminaCost": 1,
+                    "rangePattern": [
+                        "AAA",
+                        "AEA",
+                        "AAA"
+                    ]
+                },
+                {
+                    "id": "wolf_rush",
+                    "name": "Rush",
+                    "type": "MELEE",
+                    "damage": 5,
+                    "staminaCost": 2,
+                    "movementBeforeAttack": 2,
+                    "rangePattern": [
+                        "AAU",
+                        "EAA",
+                        "AAU"
+                    ]
+                },
+                {
+                    "id": "wolf_anger",
+                    "name": "Anger",
+                    "type": "ENHANCEMENT",
+                    "damage": 0,
+                    "staminaCost": 1,
+                    "selfEffects": [
+                        {
+                            "effectId": "strengthen",
+                            "amount": 1,
+                            "target": "SELF"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "soldier",
+            "name": "Soldier",
+            "tier": "NORMAL",
+            "biome": "default",
+            "maxHealth": 35,
+            "maxStamina": 3,
+            "alertRange": 2,
+            "rewardRank": 1,
+            "sprite": "textures/entities/soldier.png",
+            "eliteSprite": "textures/entities/soldier_elite.png",
+            "abilities": [
+                {
+                    "id": "soldier_slice",
+                    "name": "Slice",
+                    "type": "MELEE",
+                    "damage": 5,
+                    "staminaCost": 1,
+                    "rangePattern": [
+                        "UAU",
+                        "EAA",
+                        "UAU"
+                    ]
+                },
+                {
+                    "id": "soldier_shield_up",
+                    "name": "Shield Up",
+                    "type": "ENHANCEMENT",
+                    "damage": 0,
+                    "staminaCost": 1,
+                    "selfEffects": [
+                        {
+                            "effectId": "armored",
+                            "amount": 1,
+                            "target": "SELF"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "troll",
+            "name": "Troll",
+            "tier": "NORMAL",
+            "biome": "default",
+            "maxHealth": 40,
+            "maxStamina": 4,
+            "alertRange": 2,
+            "rewardRank": 1,
+            "sprite": "textures/entities/troll.png",
+            "eliteSprite": "textures/entities/troll_elite.png",
+            "abilities": [
+                {
+                    "id": "troll_swipe",
+                    "name": "Swipe",
+                    "type": "MELEE",
+                    "damage": 5,
+                    "staminaCost": 1,
+                    "rangePattern": [
+                        "UA",
+                        "EA",
+                        "UA"
+                    ]
+                },
+                {
+                    "id": "troll_clumsy_attack",
+                    "name": "Clumsy Attack",
+                    "type": "MELEE",
+                    "damage": 9,
+                    "staminaCost": 2,
+                    "rangePattern": [
+                        "EA"
+                    ]
+                },
+                {
+                    "id": "troll_heavy_attack",
+                    "name": "Heavy Attack",
+                    "type": "MELEE",
+                    "damage": 10,
+                    "staminaCost": 3,
+                    "rangePattern": [
+                        "UAAU",
+                        "EAAA",
+                        "UAAU"
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "vedrfolnir",
+            "name": "Vedrfolnir",
+            "tier": "BOSS",
+            "biome": "default",
+            "maxHealth": 100,
+            "maxStamina": 6,
+            "alertRange": 2,
+            "rewardRank": 3,
+            "sprite": "textures/entities/vedrfolnir.png",
+            "abilities": [
+                {
+                    "id": "vedrfolnir_anger",
+                    "name": "Anger",
+                    "type": "ENHANCEMENT",
+                    "damage": 0,
+                    "staminaCost": 2,
+                    "selfEffects": [
+                        {
+                            "effectId": "strengthen",
+                            "amount": 2,
+                            "target": "SELF"
+                        }
+                    ]
+                },
+                {
+                    "id": "vedrfolnir_strike",
+                    "name": "Strike",
+                    "type": "MELEE",
+                    "damage": 8,
+                    "staminaCost": 2,
+                    "movementAfterAttack": 1,
+                    "knockbackTiles": 1,
+                    "rangePattern": [
+                        "UAAA",
+                        "EAAA",
+                        "UAAA"
+                    ]
+                },
+                {
+                    "id": "vedrfolnir_feather_dance",
+                    "name": "Feather Dance",
+                    "type": "MELEE",
+                    "damage": 5,
+                    "staminaCost": 4,
+                    "effects": [
+                        {
+                            "effectId": "weakness",
+                            "amount": 1,
+                            "target": "TARGET"
+                        }
+                    ],
+                    "selfEffects": [
+                        {
+                            "effectId": "armored",
+                            "amount": 2,
+                            "target": "SELF"
+                        }
+                    ],
+                    "rangePattern": [
+                        "AUUUA",
+                        "UAAAU",
+                        "UAEAU",
+                        "UAAAU",
+                        "AUUUA"
+                    ]
+                },
+                {
+                    "id": "vedrfolnir_hellscream",
+                    "name": "Hellscream",
+                    "type": "MELEE",
+                    "damage": 8,
+                    "staminaCost": 6,
+                    "effects": [
+                        {
+                            "effectId": "stun",
+                            "amount": 1,
+                            "target": "TARGET"
+                        }
+                    ],
+                    "rangePattern": [
+                        "UUA",
+                        "UAA",
+                        "EAA",
+                        "UAA",
+                        "UUA"
+                    ]
+                }
+            ]
+        }
+    ]
+}

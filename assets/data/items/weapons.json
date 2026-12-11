@@ -1,0 +1,335 @@
+{
+  "weapons": [
+    {
+      "id": "sword",
+      "name": "Sword",
+      "baseDamage": 5,
+      "damagePerLevel": 2,
+      "level15BaseDamage": 36,
+      "maxLevel": 15,
+      "repeatAtLevels": [],
+      "abilities": [
+        {
+          "id": "sword_normal",
+          "name": "Normal Attack",
+          "unlockLevel": 1,
+          "damagePercent": 100,
+          "staminaCost": 1,
+          "cooldownRounds": 0,
+          "rangeType": "MELEE",
+          "rangeRadius": 0,
+          "rangePattern": [
+            "UAAU",
+            "UPAA",
+            "UAAU"
+          ],
+          "requiredState": "",
+          "grantsState": "",
+          "movementBeforeAttack": 0,
+          "movementAfterAttack": 0,
+          "repeatCount": 1,
+          "effectId": "",
+          "knockbackTiles": 0
+        },
+        {
+          "id": "sword_heavy",
+          "name": "Heavy Attack",
+          "unlockLevel": 5,
+          "damagePercent": 270,
+          "staminaCost": 3,
+          "cooldownRounds": 1,
+          "rangeType": "MELEE",
+          "rangeRadius": 0,
+          "rangePattern": [
+            "UUAAU",
+            "UPAAA",
+            "UUAAU"
+          ],
+          "requiredState": "",
+          "grantsState": "",
+          "movementBeforeAttack": 0,
+          "movementAfterAttack": 0,
+          "repeatCount": 1,
+          "effectId": "",
+          "knockbackTiles": 0
+        },
+        {
+          "id": "sword_dash",
+          "name": "Dash Attack",
+          "unlockLevel": 10,
+          "damagePercent": 200,
+          "staminaCost": 3,
+          "cooldownRounds": 1,
+          "rangeType": "MELEE",
+          "rangeRadius": 0,
+          "rangePattern": [
+            "AAA",
+            "APA",
+            "AAA"
+          ],
+          "requiredState": "",
+          "grantsState": "",
+          "movementBeforeAttack": 2,
+          "movementAfterAttack": 0,
+          "repeatCount": 1,
+          "effectId": "",
+          "knockbackTiles": 0
+        },
+        {
+          "id": "sword_confrontation",
+          "name": "Confrontation",
+          "unlockLevel": 15,
+          "damagePercent": 230,
+          "staminaCost": 5,
+          "cooldownRounds": 3,
+          "rangeType": "MELEE",
+          "rangeRadius": 0,
+          "rangePattern": [
+            "UAAAU",
+            "UPAAA",
+            "UAAAU"
+          ],
+          "requiredState": "",
+          "grantsState": "",
+          "movementBeforeAttack": 1,
+          "movementAfterAttack": 0,
+          "repeatCount": 3,
+          "effectId": "",
+          "knockbackTiles": 0
+        }
+      ]
+    },
+    {
+      "id": "lance",
+      "name": "Lance",
+      "baseDamage": 4,
+      "damagePerLevel": 1,
+      "level15BaseDamage": 0,
+      "maxLevel": 15,
+      "repeatAtLevels": [
+        8,
+        15
+      ],
+      "abilities": [
+        {
+          "id": "lance_normal",
+          "name": "Normal Attack",
+          "unlockLevel": 1,
+          "damagePercent": 100,
+          "staminaCost": 1,
+          "cooldownRounds": 0,
+          "rangeType": "MELEE",
+          "rangePattern": [
+            "PAAA"
+          ]
+        },
+        {
+          "id": "lance_heavy",
+          "name": "Heavy Attack",
+          "unlockLevel": 5,
+          "damagePercent": 200,
+          "staminaCost": 2,
+          "cooldownRounds": 1,
+          "rangeType": "MELEE",
+          "rangePattern": [
+            "UAUUU",
+            "UAAAU",
+            "UPAAA",
+            "UAAAU",
+            "UAUUU"
+          ]
+        },
+        {
+          "id": "lance_dash",
+          "name": "Dash Attack",
+          "unlockLevel": 10,
+          "damagePercent": 170,
+          "staminaCost": 3,
+          "cooldownRounds": 1,
+          "rangeType": "MELEE",
+          "rangePattern": [
+            "UAAAU",
+            "AAAAA",
+            "AAPAA",
+            "AAAAA",
+            "UAAAU"
+          ],
+          "movementBeforeAttack": 2
+        },
+        {
+          "id": "lance_uppercut",
+          "name": "Uppercut",
+          "unlockLevel": 15,
+          "damagePercent": 200,
+          "staminaCost": 4,
+          "cooldownRounds": 2,
+          "rangeType": "MELEE",
+          "rangeRadius": 0,
+          "rangePattern": [
+            "UAAAU",
+            "UPAAA",
+            "UAAAU"
+          ],
+          "requiredState": "",
+          "grantsState": "",
+          "movementBeforeAttack": 0,
+          "movementAfterAttack": 1,
+          "repeatCount": 1,
+          "effectId": "",
+          "knockbackTiles": 1
+        }
+      ]
+    },
+    {
+      "id": "bow",
+      "name": "Bow",
+      "baseDamage": 4,
+      "damagePerLevel": 2,
+      "level15BaseDamage": 0,
+      "maxLevel": 15,
+      "repeatAtLevels": [],
+      "abilities": [
+        {
+          "id": "bow_normal",
+          "name": "Normal Attack",
+          "unlockLevel": 1,
+          "damagePercent": 100,
+          "staminaCost": 1,
+          "cooldownRounds": 0,
+          "rangeType": "RANGED",
+          "rangeRadius": 3,
+          "rangePattern": [
+            "AAA",
+            "ATA",
+            "AAA"
+          ]
+        },
+        {
+          "id": "bow_charge",
+          "name": "Charge Up",
+          "unlockLevel": 5,
+          "damagePercent": 0,
+          "staminaCost": 1,
+          "cooldownRounds": 0,
+          "rangeType": "ENHANCEMENT",
+          "requiredState": "NOT_CHARGED",
+          "grantsState": "CHARGED",
+          "rangePattern": []
+        },
+        {
+          "id": "bow_heavy",
+          "name": "Heavy Attack",
+          "unlockLevel": 10,
+          "damagePercent": 220,
+          "staminaCost": 3,
+          "cooldownRounds": 3,
+          "rangeType": "RANGED",
+          "rangeRadius": 3,
+          "rangePattern": [
+            "UUAUU",
+            "UAAAU",
+            "AATAA",
+            "UAAAU",
+            "UUAUU"
+          ],
+          "requiredState": "CHARGED"
+        },
+        {
+          "id": "bow_arrow_rain",
+          "name": "Arrow Rain",
+          "unlockLevel": 15,
+          "damagePercent": 100,
+          "staminaCost": 5,
+          "cooldownRounds": 5,
+          "rangeType": "RANGED",
+          "rangeRadius": 5,
+          "rangePattern": [
+            "AAA",
+            "ATA",
+            "AAA"
+          ],
+          "repeatCount": 5
+        }
+      ]
+    },
+    {
+      "id": "staff",
+      "name": "Staff",
+      "baseDamage": 4,
+      "damagePerLevel": 2,
+      "level15BaseDamage": 0,
+      "maxLevel": 15,
+      "repeatAtLevels": [],
+      "abilities": [
+        {
+          "id": "staff_normal",
+          "name": "Normal Attack",
+          "unlockLevel": 1,
+          "damagePercent": 100,
+          "staminaCost": 1,
+          "cooldownRounds": 0,
+          "rangeType": "RANGED",
+          "rangeRadius": 3,
+          "rangePattern": [
+            "AAA",
+            "ATA",
+            "AAA"
+          ]
+        },
+        {
+          "id": "staff_firestorm",
+          "name": "Firestorm",
+          "unlockLevel": 5,
+          "damagePercent": 255,
+          "staminaCost": 3,
+          "cooldownRounds": 3,
+          "rangeType": "MELEE",
+          "rangePattern": [
+            "UUUAUU",
+            "UUAAAU",
+            "UPAAAA",
+            "UUAAAU",
+            "UUUAUU"
+          ],
+          "effectId": "flame"
+        },
+        {
+          "id": "staff_teleport",
+          "name": "Teleport",
+          "unlockLevel": 10,
+          "damagePercent": 170,
+          "staminaCost": 5,
+          "cooldownRounds": 5,
+          "rangeType": "RANGED",
+          "rangeRadius": 4,
+          "rangePattern": [
+            "AAA",
+            "ATA",
+            "AAA"
+          ],
+          "grantsState": "TELEPORT_TO_TARGET"
+        },
+        {
+          "id": "staff_charged_thunder",
+          "name": "Charged Thunder",
+          "unlockLevel": 15,
+          "damagePercent": 240,
+          "staminaCost": 4,
+          "cooldownRounds": 2,
+          "rangeType": "RANGED",
+          "rangeRadius": 3,
+          "rangePattern": [
+            "UUAUU",
+            "UAAAU",
+            "AATAA",
+            "UAAAU",
+            "UUAUU"
+          ],
+          "requiredState": "HAS_NOT_MOVED",
+          "grantsState": "CANNOT_MOVE",
+          "effectId": "stun"
+        }
+      ]
+    }
+  ]
+}

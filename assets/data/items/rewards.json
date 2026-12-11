@@ -1,0 +1,174 @@
+{
+  "ranks": [
+    {
+      "rank": 1,
+      "choices": [
+        {
+          "weight": 1,
+          "rewards": [
+            {
+              "type": "RANDOM_POTION",
+              "id": "",
+              "amount": 1,
+              "randomWeaponLevel": 0
+            }
+          ]
+        },
+        {
+          "weight": 1,
+          "rewards": [
+            {
+              "type": "RANDOM_WEAPON",
+              "id": "",
+              "amount": 1,
+              "randomWeaponLevel": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "choices": [
+        {
+          "weight": 1,
+          "rewards": [
+            {
+              "type": "ITEM",
+              "id": "mimirs_tear",
+              "amount": 1,
+              "randomWeaponLevel": 0
+            }
+          ]
+        },
+        {
+          "weight": 1,
+          "rewards": [
+            {
+              "type": "ITEM",
+              "id": "dwarves_steel",
+              "amount": 1,
+              "randomWeaponLevel": 0
+            }
+          ]
+        },
+        {
+          "weight": 1,
+          "rewards": [
+            {
+              "type": "RANDOM_WEAPON",
+              "id": "",
+              "amount": 1,
+              "randomWeaponLevel": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "choices": [
+        {
+          "weight": 1,
+          "rewards": [
+            {
+              "type": "ITEM",
+              "id": "mimirs_tear",
+              "amount": 1,
+              "randomWeaponLevel": 0
+            },
+            {
+              "type": "ITEM",
+              "id": "dwarves_steel",
+              "amount": 1,
+              "randomWeaponLevel": 0
+            }
+          ]
+        },
+        {
+          "weight": 1,
+          "rewards": [
+            {
+              "type": "RANDOM_WEAPON",
+              "id": "",
+              "amount": 2,
+              "randomWeaponLevel": 2
+            }
+          ]
+        },
+        {
+          "weight": 1,
+          "rewards": [
+            {
+              "type": "RANDOM_WEAPON",
+              "id": "",
+              "amount": 1,
+              "randomWeaponLevel": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "choices": [
+        {
+          "weight": 1,
+          "rewards": [
+            {
+              "type": "ITEM",
+              "id": "mimirs_tear",
+              "amount": 2,
+              "randomWeaponLevel": 0
+            },
+            {
+              "type": "ITEM",
+              "id": "dwarves_steel",
+              "amount": 2,
+              "randomWeaponLevel": 0
+            }
+          ]
+        },
+        {
+          "weight": 1,
+          "rewards": [
+            {
+              "type": "RANDOM_WEAPON",
+              "id": "",
+              "amount": 3,
+              "randomWeaponLevel": 2
+            }
+          ]
+        },
+        {
+          "weight": 1,
+          "rewards": [
+            {
+              "type": "RANDOM_WEAPON",
+              "id": "",
+              "amount": 1,
+              "randomWeaponLevel": 4
+            },
+            {
+              "type": "ITEM",
+              "id": "dwarves_steel",
+              "amount": 1,
+              "randomWeaponLevel": 0
+            }
+          ]
+        },
+        {
+          "weight": 1,
+          "rewards": [
+            {
+              "type": "ITEM",
+              "id": "mimirs_tear",
+              "amount": 5,
+              "randomWeaponLevel": 0
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "ownerId": "saehrimnir",
+  "displayName": "Saehrimnir",
+  "entryPoints": [
+    {
+      "id": "default",
+      "conversationId": "feast",
+      "priority": 0
+    }
+  ],
+  "conversations": [
+    {
+      "id": "feast",
+      "openingLines": [
+        {
+          "text": "Saehrimnir offers you a feast fit for the halls of the gods."
+        },
+        {
+          "text": "The meal will restore your Health and provide up to three random Potions."
+        }
+      ],
+      "choice": {
+        "prompt": "Accept Saehrimnir's feast?",
+        "options": [
+          {
+            "id": "accept",
+            "text": "Accept the feast",
+            "disabledText": "Health and Potion capacity are already full.",
+            "conditions": [
+              {
+                "type": "SAEHRIMNIR_CAN_HELP",
+                "operator": "EQUALS",
+                "value": "true"
+              }
+            ],
+            "actions": [
+              {
+                "type": "SAEHRIMNIR_FEAST"
+              },
+              {
+                "type": "AUTOSAVE"
+              }
+            ],
+            "lines": [
+              {
+                "text": "Your Health has been completely restored. You received {last_saehrimnir_potions} Potions."
+              }
+            ]
+          },
+          {
+            "id": "leave",
+            "text": "Leave",
+            "lines": [
+              {
+                "text": "Saehrimnir waits patiently for a hungrier warrior."
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "files": [
+    "data/dialogs/odin.json",
+    "data/dialogs/dwarf.json",
+    "data/dialogs/merchant.json",
+    "data/dialogs/tyr.json",
+    "data/dialogs/ullr.json",
+    "data/dialogs/njoror.json",
+    "data/dialogs/pixie.json",
+    "data/dialogs/weapon_destroyer_9000.json",
+    "data/dialogs/magni.json",
+    "data/dialogs/modi.json",
+    "data/dialogs/mysterious_voice.json",
+    "data/dialogs/prologue_pixie.json",
+    "data/dialogs/hall_guide_pixie.json",
+    "data/dialogs/pixie2.json",
+    "data/dialogs/saehrimnir.json",
+    "data/dialogs/ending_pixie.json"
+  ]
+}

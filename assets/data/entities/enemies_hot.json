@@ -1,0 +1,248 @@
+{
+  "biome": "hot",
+  "enemies": [
+    {
+      "id": "draugr",
+      "name": "Draugr",
+      "tier": "NORMAL",
+      "biome": "hot",
+      "maxHealth": 40,
+      "maxStamina": 4,
+      "alertRange": 2,
+      "rewardRank": 1,
+      "sprite": "textures/entities/draugr.png",
+      "eliteSprite": "textures/entities/draugr_elite.png",
+      "abilities": [
+        {
+          "id": "draugr_bite",
+          "name": "Bite",
+          "type": "MELEE",
+          "damage": 6,
+          "staminaCost": 2,
+          "effects": [
+            {
+              "effectId": "flame",
+              "amount": 1,
+              "target": "TARGET"
+            }
+          ],
+          "rangePattern": [
+            "UUA",
+            "EAA",
+            "UUA"
+          ]
+        },
+        {
+          "id": "draugr_rush",
+          "name": "Rush",
+          "type": "MELEE",
+          "damage": 6,
+          "staminaCost": 2,
+          "movementBeforeAttack": 2,
+          "rangePattern": [
+            "AAA",
+            "AAE",
+            "AAA"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eikthyrnir",
+      "name": "Eikthyrnir",
+      "tier": "NORMAL",
+      "biome": "hot",
+      "maxHealth": 26,
+      "maxStamina": 5,
+      "alertRange": 2,
+      "rewardRank": 1,
+      "sprite": "textures/entities/eikthyrnir.png",
+      "eliteSprite": "textures/entities/eikthyrnir_elite.png",
+      "abilities": [
+        {
+          "id": "eikthyrnir_charge",
+          "name": "Charge",
+          "type": "MELEE",
+          "damage": 4,
+          "staminaCost": 3,
+          "movementBeforeAttack": 2,
+          "rangePattern": [
+            "AAAA",
+            "AAEA",
+            "AAAA"
+          ]
+        },
+        {
+          "id": "eikthyrnir_jump_and_stomp",
+          "name": "Jump and Stomp",
+          "type": "RANGED",
+          "damage": 5,
+          "staminaCost": 4,
+          "rangeRadius": 3,
+          "teleportToTarget": true,
+          "rangePattern": [
+            "UUAUU",
+            "UAAAU",
+            "AATAA",
+            "UAAAU",
+            "UUAUU"
+          ]
+        },
+        {
+          "id": "eikthyrnir_prepare",
+          "name": "Prepare",
+          "type": "ENHANCEMENT",
+          "damage": 0,
+          "staminaCost": 2,
+          "selfEffects": [
+            {
+              "effectId": "armored",
+              "amount": 1,
+              "target": "SELF"
+            },
+            {
+              "effectId": "strengthen",
+              "amount": 1,
+              "target": "SELF"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "whelp",
+      "name": "Whelp",
+      "tier": "NORMAL",
+      "biome": "hot",
+      "maxHealth": 50,
+      "maxStamina": 3,
+      "alertRange": 2,
+      "rewardRank": 1,
+      "sprite": "textures/entities/whelp.png",
+      "eliteSprite": "textures/entities/whelp_elite.png",
+      "abilities": [
+        {
+          "id": "whelp_scale_up",
+          "name": "Scale Up",
+          "type": "ENHANCEMENT",
+          "damage": 0,
+          "staminaCost": 2,
+          "selfEffects": [
+            {
+              "effectId": "armored",
+              "amount": 1,
+              "target": "SELF"
+            }
+          ]
+        },
+        {
+          "id": "whelp_breath_attack",
+          "name": "Breath Attack",
+          "type": "MELEE",
+          "damage": 3,
+          "staminaCost": 3,
+          "effects": [
+            {
+              "effectId": "flame",
+              "amount": 1,
+              "target": "TARGET"
+            }
+          ],
+          "rangePattern": [
+            "UAAA",
+            "EAAU",
+            "UAAA"
+          ]
+        },
+        {
+          "id": "whelp_flight",
+          "name": "Flight",
+          "type": "MELEE",
+          "damage": 6,
+          "staminaCost": 3,
+          "movementBeforeAttack": 1,
+          "movementAfterAttack": 1,
+          "rangePattern": [
+            "AAAAA",
+            "AAEAA",
+            "AAAAA"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "flame_jotunn",
+      "name": "Flame Jotunn",
+      "tier": "BOSS",
+      "biome": "hot",
+      "maxHealth": 150,
+      "maxStamina": 6,
+      "alertRange": 2,
+      "rewardRank": 3,
+      "sprite": "textures/entities/flame_jotunn.png",
+      "abilities": [
+        {
+          "id": "flame_jotunn_hammer_smash",
+          "name": "Hammer Smash",
+          "type": "MELEE",
+          "damage": 9,
+          "staminaCost": 2,
+          "rangePattern": [
+            "UUAU",
+            "EAAA",
+            "UUAU"
+          ]
+        },
+        {
+          "id": "flame_jotunn_burning_skin",
+          "name": "Burning Skin",
+          "type": "MELEE",
+          "damage": 7,
+          "staminaCost": 4,
+          "effects": [
+            {
+              "effectId": "flame",
+              "amount": 2,
+              "target": "TARGET"
+            }
+          ],
+          "rangePattern": [
+            "AAAAA",
+            "AAAAA",
+            "AAEAA",
+            "AAAAA",
+            "AAAAA"
+          ]
+        },
+        {
+          "id": "flame_jotunn_fire_breath",
+          "name": "Fire Breath",
+          "type": "MELEE",
+          "damage": 8,
+          "staminaCost": 6,
+          "effects": [
+            {
+              "effectId": "flame",
+              "amount": 1,
+              "target": "TARGET"
+            },
+            {
+              "effectId": "fragile",
+              "amount": 1,
+              "target": "TARGET"
+            }
+          ],
+          "rangePattern": [
+            "UUUA",
+            "UUAU",
+            "UAUU",
+            "EAAA",
+            "UAUU",
+            "UUAU",
+            "UUUA"
+          ]
+        }
+      ]
+    }
+  ]
+}

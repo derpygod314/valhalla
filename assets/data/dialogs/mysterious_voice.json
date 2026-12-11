@@ -1,0 +1,61 @@
+{
+    "schemaVersion": 1,
+    "ownerId": "mysterious_voice",
+    "displayName": "Mysterious Voice",
+    "entryPoints": [
+        {
+            "id": "default",
+            "conversationId": "enemy_approaching",
+            "priority": 0
+        }
+    ],
+    "conversations": [
+        {
+            "id": "enemy_approaching",
+            "openingLines": [
+                {
+                    "text": "An enemy is approaching. Do not let it strike first."
+                },
+                {
+                    "text": "Use your first Sword ability on the Soldier."
+                }
+            ]
+        },
+        {
+            "id": "status_tutorial",
+            "openingLines": [
+                {
+                    "text": "The Soldier has raised its shield. Armored halves the next instances of damage it receives."
+                },
+                {
+                    "text": "Strengthen doubles damage dealt. Weakness halves damage dealt. Fragile doubles damage received."
+                },
+                {
+                    "text": "Flame deals a percentage of maximum Health at round end. Stun prevents movement."
+                }
+            ]
+        },
+        {
+            "id": "movement_tutorial",
+            "openingLines": [
+                {
+                    "text": "The wounded Soldier is retreating."
+                },
+                {
+                    "text": "Turn toward it, then press the same direction again to move. Movement costs Stamina during battle."
+                },
+                {
+                    "text": "Close the distance and attack before ending your turn."
+                }
+            ]
+        },
+        {
+            "id": "soldier_defeated",
+            "openingLines": [
+                {
+                    "text": "Well done. The Soldier dropped a level-2 Sword."
+                }
+            ]
+        }
+    ]
+}

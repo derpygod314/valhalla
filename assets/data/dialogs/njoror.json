@@ -1,0 +1,180 @@
+{
+    "schemaVersion": 1,
+    "ownerId": "njoror",
+    "displayName": "Njoror",
+    "entryPoints": [
+        {
+            "id": "complete_3",
+            "conversationId": "complete_3",
+            "priority": 330,
+            "conditions": [
+                {
+                    "type": "QUEST_STATE",
+                    "id": "njoror_quest_3",
+                    "operator": "EQUALS",
+                    "value": "FULFILLED"
+                }
+            ]
+        },
+        {
+            "id": "complete_2",
+            "conversationId": "complete_2_grant_3",
+            "priority": 320,
+            "conditions": [
+                {
+                    "type": "QUEST_STATE",
+                    "id": "njoror_quest_2",
+                    "operator": "EQUALS",
+                    "value": "FULFILLED"
+                }
+            ]
+        },
+        {
+            "id": "complete_1",
+            "conversationId": "complete_1_grant_2",
+            "priority": 310,
+            "conditions": [
+                {
+                    "type": "QUEST_STATE",
+                    "id": "njoror_quest_1",
+                    "operator": "EQUALS",
+                    "value": "FULFILLED"
+                }
+            ]
+        },
+        {
+            "id": "grant_1",
+            "conversationId": "grant_1",
+            "priority": 200,
+            "conditions": [
+                {
+                    "type": "QUEST_STATE",
+                    "id": "njoror_quest_1",
+                    "operator": "EQUALS",
+                    "value": "LOCKED"
+                }
+            ]
+        },
+        {
+            "id": "default",
+            "conversationId": "default",
+            "priority": 0
+        }
+    ],
+    "conversations": [
+        {
+            "id": "grant_1",
+            "openingLines": [
+                {
+                    "text": "...Hi. You want my blessing?"
+                },
+                {
+                    "text": "Open 10 chests."
+                }
+            ],
+            "endActions": [
+                {
+                    "type": "GRANT_QUEST",
+                    "id": "njoror_quest_1"
+                },
+                {
+                    "type": "AUTOSAVE"
+                }
+            ]
+        },
+        {
+            "id": "complete_1_grant_2",
+            "openingLines": [
+                {
+                    "text": "Cool. Have it."
+                }
+            ],
+            "checkpointActions": [
+                {
+                    "type": "COMPLETE_QUEST",
+                    "id": "njoror_quest_1"
+                },
+                {
+                    "type": "GRANT_QUEST",
+                    "id": "njoror_quest_2"
+                }
+            ],
+            "closingLines": [
+                {
+                    "text": "Njoror's Blessing may now be chosen before a run. 10% more SP is granted at the end of each run."
+                },
+                {
+                    "text": "Open 20 chests in total to strengthen the blessing."
+                }
+            ],
+            "endActions": [
+                {
+                    "type": "AUTOSAVE"
+                }
+            ]
+        },
+        {
+            "id": "complete_2_grant_3",
+            "openingLines": [
+                {
+                    "text": "You are back. Huh."
+                }
+            ],
+            "checkpointActions": [
+                {
+                    "type": "COMPLETE_QUEST",
+                    "id": "njoror_quest_2"
+                },
+                {
+                    "type": "GRANT_QUEST",
+                    "id": "njoror_quest_3"
+                }
+            ],
+            "closingLines": [
+                {
+                    "text": "Njoror's Blessing now grants 20% more SP at the end of each run."
+                },
+                {
+                    "text": "Open 30 chests in total for the final blessing."
+                }
+            ],
+            "endActions": [
+                {
+                    "type": "AUTOSAVE"
+                }
+            ]
+        },
+        {
+            "id": "complete_3",
+            "openingLines": [
+                {
+                    "text": "Ugh, fine."
+                }
+            ],
+            "checkpointActions": [
+                {
+                    "type": "COMPLETE_QUEST",
+                    "id": "njoror_quest_3"
+                }
+            ],
+            "closingLines": [
+                {
+                    "text": "Njoror's Blessing now grants 30% more SP at the end of each run."
+                }
+            ],
+            "endActions": [
+                {
+                    "type": "AUTOSAVE"
+                }
+            ]
+        },
+        {
+            "id": "default",
+            "openingLines": [
+                {
+                    "text": "Go. Don't bother me."
+                }
+            ]
+        }
+    ]
+}

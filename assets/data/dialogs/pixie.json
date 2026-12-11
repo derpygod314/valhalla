@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "ownerId": "pixie",
+  "displayName": "Pixie",
+  "entryPoints": [
+    {
+      "id": "default",
+      "conversationId": "gift",
+      "priority": 0
+    }
+  ],
+  "conversations": [
+    {
+      "id": "gift",
+      "openingLines": [
+        {
+          "text": "A tiny light circles around you, laughing softly."
+        },
+        {
+          "text": "The Pixie leaves a fragment of power in your hands."
+        }
+      ],
+      "checkpointActions": [
+        {
+          "type": "GRANT_PIXIE_SOUL_POINT"
+        }
+      ],
+      "closingLines": [
+        {
+          "text": "You gained 1 Soul Point."
+        }
+      ]
+    }
+  ]
+}

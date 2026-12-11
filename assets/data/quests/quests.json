@@ -1,0 +1,154 @@
+{
+  "quests": [
+    {
+      "id": "main_quest_1",
+      "name": "The First Floor",
+      "description": "Clear Floor 1 of the dungeon.",
+      "questGiver": "odin",
+      "prerequisiteQuestId": "",
+      "requirementType": "CLEAR_FLOOR",
+      "requirementAmount": 1,
+      "rewardSoulPoints": 10
+    },
+    {
+      "id": "main_quest_2",
+      "name": "Deeper Into Valhalla",
+      "description": "Clear Floor 2 of the dungeon.",
+      "questGiver": "odin",
+      "prerequisiteQuestId": "main_quest_1",
+      "requirementType": "CLEAR_FLOOR",
+      "requirementAmount": 2,
+      "rewardSoulPoints": 20
+    },
+    {
+      "id": "main_quest_3",
+      "name": "The Third Trial",
+      "description": "Clear Floor 3 of the dungeon.",
+      "questGiver": "odin",
+      "prerequisiteQuestId": "main_quest_2",
+      "requirementType": "CLEAR_FLOOR",
+      "requirementAmount": 3,
+      "rewardSoulPoints": 30
+    },
+    {
+      "id": "tyr_quest_1",
+      "name": "Tyr's Trial I",
+      "description": "Defeat 15 enemies.",
+      "questGiver": "tyr",
+      "prerequisiteQuestId": "",
+      "requirementType": "DEFEAT_ENEMIES_LIFETIME",
+      "requirementAmount": 15,
+      "rewardSoulPoints": 0
+    },
+    {
+      "id": "tyr_quest_2",
+      "name": "Tyr's Trial II",
+      "description": "Defeat 30 enemies in total.",
+      "questGiver": "tyr",
+      "prerequisiteQuestId": "tyr_quest_1",
+      "requirementType": "DEFEAT_ENEMIES_LIFETIME",
+      "requirementAmount": 30,
+      "rewardSoulPoints": 0
+    },
+    {
+      "id": "tyr_quest_3",
+      "name": "Tyr's Trial III",
+      "description": "Defeat 60 enemies in total.",
+      "questGiver": "tyr",
+      "prerequisiteQuestId": "tyr_quest_2",
+      "requirementType": "DEFEAT_ENEMIES_LIFETIME",
+      "requirementAmount": 60,
+      "rewardSoulPoints": 0
+    },
+    {
+      "id": "ullr_quest_1",
+      "name": "Ullr's Trial I",
+      "description": "Clear 3 Dungeon floors.",
+      "questGiver": "ullr",
+      "prerequisiteQuestId": "",
+      "requirementType": "CLEAR_FLOORS_LIFETIME",
+      "requirementAmount": 3,
+      "rewardSoulPoints": 0
+    },
+    {
+      "id": "ullr_quest_2",
+      "name": "Ullr's Trial II",
+      "description": "Clear 6 Dungeon floors in total.",
+      "questGiver": "ullr",
+      "prerequisiteQuestId": "ullr_quest_1",
+      "requirementType": "CLEAR_FLOORS_LIFETIME",
+      "requirementAmount": 6,
+      "rewardSoulPoints": 0
+    },
+    {
+      "id": "ullr_quest_3",
+      "name": "Ullr's Trial III",
+      "description": "Clear 9 Dungeon floors in total.",
+      "questGiver": "ullr",
+      "prerequisiteQuestId": "ullr_quest_2",
+      "requirementType": "CLEAR_FLOORS_LIFETIME",
+      "requirementAmount": 9,
+      "rewardSoulPoints": 0
+    },
+    {
+      "id": "njoror_quest_1",
+      "name": "Njoror's Trial I",
+      "description": "Open 10 chests.",
+      "questGiver": "njoror",
+      "prerequisiteQuestId": "",
+      "requirementType": "OPEN_CHESTS_LIFETIME",
+      "requirementAmount": 10,
+      "rewardSoulPoints": 0
+    },
+    {
+      "id": "njoror_quest_2",
+      "name": "Njoror's Trial II",
+      "description": "Open 20 chests in total.",
+      "questGiver": "njoror",
+      "prerequisiteQuestId": "njoror_quest_1",
+      "requirementType": "OPEN_CHESTS_LIFETIME",
+      "requirementAmount": 20,
+      "rewardSoulPoints": 0
+    },
+    {
+      "id": "njoror_quest_3",
+      "name": "Njoror's Trial III",
+      "description": "Open 30 chests in total.",
+      "questGiver": "njoror",
+      "prerequisiteQuestId": "njoror_quest_2",
+      "requirementType": "OPEN_CHESTS_LIFETIME",
+      "requirementAmount": 30,
+      "rewardSoulPoints": 0
+    },
+    {
+      "id": "magni_quest_1",
+      "name": "The Lost Axe",
+      "description": "Find Modi on Floor 6 or later and recover Magni's Axe.",
+      "questGiver": "magni",
+      "prerequisiteQuestId": "",
+      "requirementType": "FIND_MODI",
+      "requirementAmount": 1,
+      "rewardSoulPoints": 0
+    },
+    {
+      "id": "magni_quest_2",
+      "name": "The Brother's Hammer",
+      "description": "Find Modi again on Floor 6 or later and receive Modi's Hammer.",
+      "questGiver": "magni",
+      "prerequisiteQuestId": "magni_quest_1",
+      "requirementType": "FIND_MODI",
+      "requirementAmount": 1,
+      "rewardSoulPoints": 0
+    },
+    {
+      "id": "magni_quest_3",
+      "name": "The Return of Gullfaxi",
+      "description": "Find Modi one final time on Floor 6 or later and recover Gullfaxi.",
+      "questGiver": "magni",
+      "prerequisiteQuestId": "magni_quest_2",
+      "requirementType": "FIND_MODI",
+      "requirementAmount": 1,
+      "rewardSoulPoints": 0
+    }
+  ]
+}

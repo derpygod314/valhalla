@@ -1,0 +1,52 @@
+{
+  "effects": [
+    {
+      "id": "strengthen",
+      "name": "Strengthen",
+      "type": "BUFF",
+      "description": "The next x instances of damage dealt are doubled.",
+      "icon": "textures/status_bar/strengthen.png",
+      "stackable": true
+    },
+    {
+      "id": "armored",
+      "name": "Armored",
+      "type": "BUFF",
+      "description": "The next x instances of damage taken are halved.",
+      "icon": "textures/status_bar/armored.png",
+      "stackable": true
+    },
+    {
+      "id": "fragile",
+      "name": "Fragile",
+      "type": "DEBUFF",
+      "description": "The next x instances of damage taken are doubled.",
+      "icon": "textures/status_bar/fragile.png",
+      "stackable": true
+    },
+    {
+      "id": "weakness",
+      "name": "Weakness",
+      "type": "DEBUFF",
+      "description": "The next x instances of damage dealt are halved.",
+      "icon": "textures/status_bar/weakness.png",
+      "stackable": true
+    },
+    {
+      "id": "flame",
+      "name": "Flame",
+      "type": "DEBUFF",
+      "description": "Takes max-health damage at the end of each round.",
+      "icon": "textures/status_bar/flame.png",
+      "stackable": true
+    },
+    {
+      "id": "stun",
+      "name": "Stun",
+      "type": "DEBUFF",
+      "description": "Cannot move for x rounds.",
+      "icon": "textures/status_bar/stun.png",
+      "stackable": true
+    }
+  ]
+}

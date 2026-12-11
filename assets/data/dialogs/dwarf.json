@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "ownerId": "dwarf",
+  "displayName": "Dwarf",
+  "entryPoints": [
+    {
+      "id": "default",
+      "conversationId": "upgrade_offer",
+      "priority": 0
+    }
+  ],
+  "conversations": [
+    {
+      "id": "upgrade_offer",
+      "openingLines": [
+        {
+          "text": "That weapon has seen use, but not enough care. The edge is uneven, the balance is poor, and I can tell you have been striking walls with it."
+        },
+        {
+          "text": "For 1 Soul Point, I will improve it by one to three levels. No promises beyond that. Steel has its limits, even when the smith does not."
+        }
+      ],
+      "choice": {
+        "prompt": "Will you take the offer?",
+        "options": [
+          {
+            "id": "accept",
+            "text": "Take the offer",
+            "disabledText": "Requires 1 SP and a weapon below Lv.15.",
+            "conditions": [
+              {
+                "type": "SOUL_POINTS",
+                "operator": "GREATER_OR_EQUAL",
+                "value": "1"
+              },
+              {
+                "type": "EQUIPPED_WEAPON_BELOW_LEVEL",
+                "operator": "LESS_THAN",
+                "value": "15"
+              }
+            ],
+            "actions": [
+              {
+                "type": "SPEND_SOUL_POINTS",
+                "amount": 1
+              },
+              {
+                "type": "UPGRADE_EQUIPPED_WEAPON_RANDOM",
+                "amount": 3
+              },
+              {
+                "type": "AUTOSAVE"
+              }
+            ],
+            "lines": [
+              {
+                "text": "Hand it over. This will only take a moment."
+              },
+              {
+                "text": "There. Stronger, sharper, and considerably less offensive to look at. Try not to ruin my work."
+              }
+            ]
+          },
+          {
+            "id": "leave",
+            "text": "Leave",
+            "lines": [
+              {
+                "text": "Hmph. Come back when you have the sense to appreciate good steel."
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

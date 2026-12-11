@@ -1,0 +1,195 @@
+{
+  "schemaVersion": 1,
+  "ownerId": "magni",
+  "displayName": "Magni",
+  "entryPoints": [
+    {
+      "id": "complete_3",
+      "conversationId": "complete_3",
+      "priority": 330,
+      "conditions": [
+        {
+          "type": "QUEST_STATE",
+          "id": "magni_quest_3",
+          "operator": "EQUALS",
+          "value": "FULFILLED"
+        }
+      ]
+    },
+    {
+      "id": "complete_2",
+      "conversationId": "complete_2_grant_3",
+      "priority": 320,
+      "conditions": [
+        {
+          "type": "QUEST_STATE",
+          "id": "magni_quest_2",
+          "operator": "EQUALS",
+          "value": "FULFILLED"
+        }
+      ]
+    },
+    {
+      "id": "complete_1",
+      "conversationId": "complete_1_grant_2",
+      "priority": 310,
+      "conditions": [
+        {
+          "type": "QUEST_STATE",
+          "id": "magni_quest_1",
+          "operator": "EQUALS",
+          "value": "FULFILLED"
+        }
+      ]
+    },
+    {
+      "id": "grant_1",
+      "conversationId": "grant_1",
+      "priority": 200,
+      "conditions": [
+        {
+          "type": "QUEST_STATE",
+          "id": "magni_quest_1",
+          "operator": "EQUALS",
+          "value": "LOCKED"
+        }
+      ]
+    },
+    {
+      "id": "default",
+      "conversationId": "default",
+      "priority": 0
+    }
+  ],
+  "conversations": [
+    {
+      "id": "grant_1",
+      "openingLines": [
+        {
+          "text": "My brother Modi is somewhere in the deeper Dungeon."
+        },
+        {
+          "text": "Find him on Floor 6 or beyond and bring back my axe."
+        }
+      ],
+      "endActions": [
+        {
+          "type": "GRANT_QUEST",
+          "id": "magni_quest_1"
+        },
+        {
+          "type": "AUTOSAVE"
+        }
+      ]
+    },
+    {
+      "id": "complete_1_grant_2",
+      "openingLines": [
+        {
+          "text": "You found Modi—and my axe."
+        }
+      ],
+      "checkpointActions": [
+        {
+          "type": "REMOVE_QUEST_ITEM",
+          "id": "magnis_axe",
+          "amount": 1
+        },
+        {
+          "type": "COMPLETE_QUEST",
+          "id": "magni_quest_1"
+        },
+        {
+          "type": "GRANT_QUEST",
+          "id": "magni_quest_2"
+        }
+      ],
+      "closingLines": [
+        {
+          "text": "Magni and Modi's Blessing may now be selected before a run. After dealing damage, it grants Armored 1."
+        },
+        {
+          "text": "Find Modi again on Floor 6 or beyond. This time, bring back his hammer."
+        }
+      ],
+      "endActions": [
+        {
+          "type": "AUTOSAVE"
+        }
+      ]
+    },
+    {
+      "id": "complete_2_grant_3",
+      "openingLines": [
+        {
+          "text": "Modi trusted you with his hammer. Then our bond is stronger than I expected."
+        }
+      ],
+      "checkpointActions": [
+        {
+          "type": "REMOVE_QUEST_ITEM",
+          "id": "modis_hammer",
+          "amount": 1
+        },
+        {
+          "type": "COMPLETE_QUEST",
+          "id": "magni_quest_2"
+        },
+        {
+          "type": "GRANT_QUEST",
+          "id": "magni_quest_3"
+        }
+      ],
+      "closingLines": [
+        {
+          "text": "The blessing now grants Armored 2 after you deal damage."
+        },
+        {
+          "text": "One final task remains. Find Modi and recover Gullfaxi."
+        }
+      ],
+      "endActions": [
+        {
+          "type": "AUTOSAVE"
+        }
+      ]
+    },
+    {
+      "id": "complete_3",
+      "openingLines": [
+        {
+          "text": "Gullfaxi has returned. Our three trials are complete."
+        }
+      ],
+      "checkpointActions": [
+        {
+          "type": "REMOVE_QUEST_ITEM",
+          "id": "gullfaxi",
+          "amount": 1
+        },
+        {
+          "type": "COMPLETE_QUEST",
+          "id": "magni_quest_3"
+        }
+      ],
+      "closingLines": [
+        {
+          "text": "Magni and Modi's Blessing now grants Armored 3 after every successful damage instance."
+        }
+      ],
+      "endActions": [
+        {
+          "type": "AUTOSAVE"
+        }
+      ]
+    },
+    {
+      "id": "default",
+      "openingLines": [
+        {
+          "text": "Strength means little when it is carried alone."
+        }
+      ]
+    }
+  ]
+}

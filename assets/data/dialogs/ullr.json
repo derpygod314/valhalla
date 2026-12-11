@@ -1,0 +1,180 @@
+{
+    "schemaVersion": 1,
+    "ownerId": "ullr",
+    "displayName": "Ullr",
+    "entryPoints": [
+        {
+            "id": "complete_3",
+            "conversationId": "complete_3",
+            "priority": 330,
+            "conditions": [
+                {
+                    "type": "QUEST_STATE",
+                    "id": "ullr_quest_3",
+                    "operator": "EQUALS",
+                    "value": "FULFILLED"
+                }
+            ]
+        },
+        {
+            "id": "complete_2",
+            "conversationId": "complete_2_grant_3",
+            "priority": 320,
+            "conditions": [
+                {
+                    "type": "QUEST_STATE",
+                    "id": "ullr_quest_2",
+                    "operator": "EQUALS",
+                    "value": "FULFILLED"
+                }
+            ]
+        },
+        {
+            "id": "complete_1",
+            "conversationId": "complete_1_grant_2",
+            "priority": 310,
+            "conditions": [
+                {
+                    "type": "QUEST_STATE",
+                    "id": "ullr_quest_1",
+                    "operator": "EQUALS",
+                    "value": "FULFILLED"
+                }
+            ]
+        },
+        {
+            "id": "grant_1",
+            "conversationId": "grant_1",
+            "priority": 200,
+            "conditions": [
+                {
+                    "type": "QUEST_STATE",
+                    "id": "ullr_quest_1",
+                    "operator": "EQUALS",
+                    "value": "LOCKED"
+                }
+            ]
+        },
+        {
+            "id": "default",
+            "conversationId": "default",
+            "priority": 0
+        }
+    ],
+    "conversations": [
+        {
+            "id": "grant_1",
+            "openingLines": [
+                {
+                    "text": "Hunting is art. Ye ought to experience it yourself."
+                },
+                {
+                    "text": "Clear 3 floors and see how it goes."
+                }
+            ],
+            "endActions": [
+                {
+                    "type": "GRANT_QUEST",
+                    "id": "ullr_quest_1"
+                },
+                {
+                    "type": "AUTOSAVE"
+                }
+            ]
+        },
+        {
+            "id": "complete_1_grant_2",
+            "openingLines": [
+                {
+                    "text": "Ye have cleared 3 floors. Felt the fire within you?"
+                }
+            ],
+            "checkpointActions": [
+                {
+                    "type": "COMPLETE_QUEST",
+                    "id": "ullr_quest_1"
+                },
+                {
+                    "type": "GRANT_QUEST",
+                    "id": "ullr_quest_2"
+                }
+            ],
+            "closingLines": [
+                {
+                    "text": "Ullr's Blessing may now be chosen before a run. It grants 10% more ranged damage."
+                },
+                {
+                    "text": "Clear 6 floors in total to strengthen the blessing."
+                }
+            ],
+            "endActions": [
+                {
+                    "type": "AUTOSAVE"
+                }
+            ]
+        },
+        {
+            "id": "complete_2_grant_3",
+            "openingLines": [
+                {
+                    "text": "Ye have cleared 6 floors! Learning from battle is the way to go."
+                }
+            ],
+            "checkpointActions": [
+                {
+                    "type": "COMPLETE_QUEST",
+                    "id": "ullr_quest_2"
+                },
+                {
+                    "type": "GRANT_QUEST",
+                    "id": "ullr_quest_3"
+                }
+            ],
+            "closingLines": [
+                {
+                    "text": "Ullr's Blessing now grants 20% more ranged damage."
+                },
+                {
+                    "text": "Clear 9 floors in total for the final blessing."
+                }
+            ],
+            "endActions": [
+                {
+                    "type": "AUTOSAVE"
+                }
+            ]
+        },
+        {
+            "id": "complete_3",
+            "openingLines": [
+                {
+                    "text": "Ye have cleared 9 floors, congratulations!"
+                }
+            ],
+            "checkpointActions": [
+                {
+                    "type": "COMPLETE_QUEST",
+                    "id": "ullr_quest_3"
+                }
+            ],
+            "closingLines": [
+                {
+                    "text": "Ullr's Blessing now grants 30% more ranged damage."
+                }
+            ],
+            "endActions": [
+                {
+                    "type": "AUTOSAVE"
+                }
+            ]
+        },
+        {
+            "id": "default",
+            "openingLines": [
+                {
+                    "text": "Have fun!"
+                }
+            ]
+        }
+    ]
+}

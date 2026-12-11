@@ -1,0 +1,158 @@
+{
+  "items": [
+    {
+      "id": "health_potion",
+      "name": "Health Potion",
+      "category": "POTION",
+      "description": "Completely restores Health.",
+      "target": "SELF",
+      "effectId": "RESTORE_HEALTH_FULL",
+      "minAmount": 1,
+      "maxAmount": 1,
+      "usableInBattle": true
+    },
+    {
+      "id": "stamina_potion",
+      "name": "Stamina Potion",
+      "category": "POTION",
+      "description": "Completely restores Stamina.",
+      "target": "SELF",
+      "effectId": "RESTORE_STAMINA_FULL",
+      "minAmount": 1,
+      "maxAmount": 1,
+      "usableInBattle": true
+    },
+    {
+      "id": "accelerate_potion",
+      "name": "Accelerate Potion",
+      "category": "POTION",
+      "description": "Grants an additional player-only round.",
+      "target": "SELF",
+      "effectId": "ACCELERATE",
+      "minAmount": 1,
+      "maxAmount": 1,
+      "usableInBattle": true
+    },
+    {
+      "id": "strength_potion",
+      "name": "Strength Potion",
+      "category": "POTION",
+      "description": "Grants Strengthen.",
+      "target": "SELF",
+      "effectId": "strengthen",
+      "minAmount": 1,
+      "maxAmount": 3,
+      "usableInBattle": true
+    },
+    {
+      "id": "armor_potion",
+      "name": "Armor Potion",
+      "category": "POTION",
+      "description": "Grants Armored.",
+      "target": "SELF",
+      "effectId": "armored",
+      "minAmount": 1,
+      "maxAmount": 3,
+      "usableInBattle": true
+    },
+    {
+      "id": "fragile_potion",
+      "name": "Fragile Potion",
+      "category": "POTION",
+      "description": "Inflicts Fragile in a 3x3 area.",
+      "target": "AREA",
+      "effectId": "fragile",
+      "minAmount": 1,
+      "maxAmount": 3,
+      "usableInBattle": true
+    },
+    {
+      "id": "weakness_potion",
+      "name": "Weakness Potion",
+      "category": "POTION",
+      "description": "Inflicts Weakness in a 3x3 area.",
+      "target": "AREA",
+      "effectId": "weakness",
+      "minAmount": 1,
+      "maxAmount": 3,
+      "usableInBattle": true
+    },
+    {
+      "id": "flame_potion",
+      "name": "Flame Potion",
+      "category": "POTION",
+      "description": "Inflicts Flame in a 3x3 area.",
+      "target": "AREA",
+      "effectId": "flame",
+      "minAmount": 1,
+      "maxAmount": 3,
+      "usableInBattle": true
+    },
+    {
+      "id": "stun_potion",
+      "name": "Stun Potion",
+      "category": "POTION",
+      "description": "Inflicts Stun in a 3x3 area.",
+      "target": "AREA",
+      "effectId": "stun",
+      "minAmount": 1,
+      "maxAmount": 3,
+      "usableInBattle": true
+    },
+    {
+      "id": "mimirs_tear",
+      "name": "Mimir's Tear",
+      "category": "MATERIAL",
+      "description": "Permanently grants one Soul Point.",
+      "target": "SELF",
+      "effectId": "ADD_SOUL_POINT",
+      "minAmount": 1,
+      "maxAmount": 1,
+      "usableInBattle": false
+    },
+    {
+      "id": "dwarves_steel",
+      "name": "Dwarves' Steel",
+      "category": "MATERIAL",
+      "description": "Raises the equipped weapon by one level.",
+      "target": "EQUIPPED_WEAPON",
+      "effectId": "UPGRADE_WEAPON",
+      "minAmount": 1,
+      "maxAmount": 1,
+      "usableInBattle": false
+    },
+    {
+      "id": "magnis_axe",
+      "name": "Magni's Axe",
+      "category": "QUEST_ITEM",
+      "description": "Magni's lost axe, recovered from Modi.",
+      "target": "QUEST",
+      "effectId": "",
+      "minAmount": 1,
+      "maxAmount": 1,
+      "usableInBattle": false
+    },
+    {
+      "id": "modis_hammer",
+      "name": "Modi's Hammer",
+      "category": "QUEST_ITEM",
+      "description": "Modi's hammer, entrusted to you for Magni.",
+      "target": "QUEST",
+      "effectId": "",
+      "minAmount": 1,
+      "maxAmount": 1,
+      "usableInBattle": false
+    },
+    {
+      "id": "gullfaxi",
+      "name": "Gullfaxi",
+      "category": "QUEST_ITEM",
+      "description": "The golden-maned horse Gullfaxi, represented by a token of its return.",
+      "target": "QUEST",
+      "effectId": "",
+      "minAmount": 1,
+      "maxAmount": 1,
+      "usableInBattle": false
+    }
+  ]
+}

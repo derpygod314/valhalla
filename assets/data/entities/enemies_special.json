@@ -1,0 +1,478 @@
+{
+  "enemies": [
+    {
+      "id": "special_soldier",
+      "name": "Soldier",
+      "tier": "SPECIAL",
+      "maxHealth": 35,
+      "maxStamina": 3,
+      "alertRange": 2,
+      "rewardRank": 0,
+      "sprite": "textures/entities/soldier.png",
+      "abilities": [
+        {
+          "id": "special_soldier_slice",
+          "name": "Slice",
+          "type": "MELEE",
+          "damage": 5,
+          "staminaCost": 1,
+          "rangePattern": [
+            "UAU",
+            "EAA",
+            "UAU"
+          ]
+        },
+        {
+          "id": "special_soldier_shield_up",
+          "name": "Shield Up",
+          "type": "ENHANCEMENT",
+          "damage": 0,
+          "staminaCost": 1,
+          "selfEffects": [
+            {
+              "effectId": "armored",
+              "amount": 1,
+              "target": "SELF"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "skeleton",
+      "name": "Skeleton",
+      "tier": "SPECIAL",
+      "maxHealth": 8,
+      "maxStamina": 2,
+      "alertRange": 2,
+      "rewardRank": 0,
+      "sprite": "textures/entities/skeleton.png",
+      "abilities": [
+        {
+          "id": "skeleton_normal_attack",
+          "name": "Normal Attack",
+          "type": "MELEE",
+          "damage": 5,
+          "staminaCost": 1,
+          "rangePattern": [
+            "EA"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "huginn",
+      "name": "Huginn",
+      "tier": "SPECIAL",
+      "maxHealth": 50,
+      "maxStamina": 4,
+      "alertRange": 2,
+      "rewardRank": 0,
+      "sprite": "textures/entities/huginn.png",
+      "abilities": [
+        {
+          "id": "huginn_peck",
+          "name": "Peck",
+          "type": "MELEE",
+          "damage": 10,
+          "staminaCost": 2,
+          "effects": [
+            {
+              "effectId": "fragile",
+              "amount": 1,
+              "target": "TARGET"
+            }
+          ],
+          "rangePattern": [
+            "EAA"
+          ]
+        },
+        {
+          "id": "huginn_sense_magic",
+          "name": "Sense Magic",
+          "type": "ENHANCEMENT",
+          "damage": 0,
+          "staminaCost": 2,
+          "healing": [
+            {
+              "amount": 10,
+              "target": "SELF"
+            },
+            {
+              "amount": 10,
+              "target": "ODIN"
+            }
+          ],
+          "effects": [
+            {
+              "effectId": "flame",
+              "amount": 1,
+              "target": "PLAYER"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "muninn",
+      "name": "Muninn",
+      "tier": "SPECIAL",
+      "maxHealth": 50,
+      "maxStamina": 4,
+      "alertRange": 2,
+      "rewardRank": 0,
+      "sprite": "textures/entities/muninn.png",
+      "abilities": [
+        {
+          "id": "muninn_peck",
+          "name": "Peck",
+          "type": "MELEE",
+          "damage": 10,
+          "staminaCost": 2,
+          "effects": [
+            {
+              "effectId": "fragile",
+              "amount": 1,
+              "target": "TARGET"
+            }
+          ],
+          "rangePattern": [
+            "EAA"
+          ]
+        },
+        {
+          "id": "muninn_mind_magic",
+          "name": "Mind Magic",
+          "type": "ENHANCEMENT",
+          "damage": 0,
+          "staminaCost": 2,
+          "healing": [
+            {
+              "amount": 10,
+              "target": "SELF"
+            },
+            {
+              "amount": 10,
+              "target": "ODIN"
+            }
+          ],
+          "effects": [
+            {
+              "effectId": "stun",
+              "amount": 1,
+              "target": "PLAYER"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sleipnir",
+      "name": "Sleipnir",
+      "tier": "SPECIAL",
+      "maxHealth": 120,
+      "maxStamina": 7,
+      "alertRange": 2,
+      "rewardRank": 0,
+      "sprite": "textures/entities/sleipnir.png",
+      "abilities": [
+        {
+          "id": "sleipnir_charge",
+          "name": "Charge",
+          "type": "MELEE",
+          "damage": 14,
+          "staminaCost": 3,
+          "movementBeforeAttack": 2,
+          "knockbackTiles": 1,
+          "rangePattern": [
+            "AAAA",
+            "AAEA",
+            "AAAA"
+          ]
+        },
+        {
+          "id": "sleipnir_jump_and_stomp",
+          "name": "Jump and Stomp",
+          "type": "RANGED",
+          "damage": 25,
+          "staminaCost": 6,
+          "rangeRadius": 4,
+          "teleportToTarget": true,
+          "knockbackTiles": 1,
+          "rangePattern": [
+            "UAUAU",
+            "AAAAA",
+            "UATAU",
+            "AAAAA",
+            "UAUAU"
+          ]
+        },
+        {
+          "id": "sleipnir_conquer",
+          "name": "Conquer",
+          "type": "MELEE",
+          "damage": 15,
+          "staminaCost": 7,
+          "movementBeforeAttack": 1,
+          "movementAfterAttack": 1,
+          "knockbackTiles": 1,
+          "effects": [
+            {
+              "effectId": "flame",
+              "amount": 2,
+              "target": "TARGET"
+            },
+            {
+              "effectId": "fragile",
+              "amount": 1,
+              "target": "TARGET"
+            }
+          ],
+          "selfEffects": [
+            {
+              "effectId": "strengthen",
+              "amount": 2,
+              "target": "SELF"
+            },
+            {
+              "effectId": "armored",
+              "amount": 1,
+              "target": "SELF"
+            }
+          ],
+          "rangePattern": [
+            "AUAUA",
+            "UAEAU",
+            "AUAUA"
+          ]
+        },
+        {
+          "id": "sleipnir_ready_for_battle",
+          "name": "Ready for Battle",
+          "type": "ENHANCEMENT",
+          "damage": 0,
+          "staminaCost": 4,
+          "allyEffects": [
+            {
+              "effectId": "armored",
+              "amount": 3,
+              "target": "SELF"
+            },
+            {
+              "effectId": "armored",
+              "amount": 3,
+              "target": "ODIN"
+            }
+          ],
+          "healing": [
+            {
+              "amount": 20,
+              "target": "SELF"
+            },
+            {
+              "amount": 20,
+              "target": "ODIN"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ending_odin",
+      "name": "Odin",
+      "tier": "SPECIAL",
+      "maxHealth": 799,
+      "maxStamina": 12,
+      "alertRange": 999,
+      "rewardRank": 0,
+      "sprite": "textures/entities/odin_boss.png",
+      "abilitiesPerTurn": 3,
+      "abilitiesMustBeDistinct": true,
+      "healthTriggers": [
+        {
+          "healthAtOrBelow": 514,
+          "triggerOnce": true,
+          "summons": [
+            {
+              "enemyId": "huginn",
+              "amount": 1,
+              "placement": "NEXT_TO_SUMMONER"
+            },
+            {
+              "enemyId": "muninn",
+              "amount": 1,
+              "placement": "NEXT_TO_SUMMONER"
+            }
+          ]
+        },
+        {
+          "healthAtOrBelow": 325,
+          "triggerOnce": true,
+          "summons": [
+            {
+              "enemyId": "sleipnir",
+              "amount": 1,
+              "placement": "FACING_TILE"
+            }
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "id": "odin_baleyg",
+          "name": "Baleyg",
+          "type": "MELEE",
+          "damage": 12,
+          "staminaCost": 3,
+          "effects": [
+            {
+              "effectId": "flame",
+              "amount": 3,
+              "target": "TARGET"
+            }
+          ],
+          "rangePattern": [
+            "EAAAA"
+          ]
+        },
+        {
+          "id": "odin_fjolnir",
+          "name": "Fjolnir",
+          "type": "ENHANCEMENT",
+          "damage": 0,
+          "staminaCost": 5,
+          "clearOwnDebuffs": true,
+          "selfEffects": [
+            {
+              "effectId": "armored",
+              "amount": 2,
+              "target": "SELF"
+            },
+            {
+              "effectId": "strengthen",
+              "amount": 2,
+              "target": "SELF"
+            }
+          ]
+        },
+        {
+          "id": "odin_glapsvin",
+          "name": "Glapsvin",
+          "type": "RANGED",
+          "damage": 20,
+          "staminaCost": 6,
+          "rangeRadius": 4,
+          "effects": [
+            {
+              "effectId": "stun",
+              "amount": 1,
+              "target": "TARGET"
+            },
+            {
+              "effectId": "weakness",
+              "amount": 1,
+              "target": "TARGET"
+            },
+            {
+              "effectId": "flame",
+              "amount": 1,
+              "target": "TARGET"
+            }
+          ],
+          "visualEffect": "STAFF_NORMAL",
+          "rangePattern": [
+            "T"
+          ]
+        },
+        {
+          "id": "odin_darraor",
+          "name": "Darraor",
+          "type": "MELEE",
+          "damage": 15,
+          "staminaCost": 4,
+          "movementAfterAttack": 2,
+          "effects": [
+            {
+              "effectId": "fragile",
+              "amount": 2,
+              "target": "TARGET"
+            }
+          ],
+          "rangePattern": [
+            "AAAAU",
+            "EAAAA",
+            "AAAAU"
+          ]
+        },
+        {
+          "id": "odin_yjungr",
+          "name": "Yjungr",
+          "type": "MELEE",
+          "damage": 15,
+          "staminaCost": 2,
+          "knockbackTiles": 1,
+          "rangePattern": [
+            "UUAU",
+            "UAAA",
+            "EAAA",
+            "UAAA",
+            "UUAU"
+          ]
+        },
+        {
+          "id": "odin_valfodr",
+          "name": "Valfodr",
+          "type": "ENHANCEMENT",
+          "damage": 0,
+          "staminaCost": 2,
+          "summons": [
+            {
+              "enemyId": "skeleton",
+              "amount": 2,
+              "placement": "BEHIND",
+              "maximumActive": 0
+            }
+          ]
+        },
+        {
+          "id": "odin_sigfodr",
+          "name": "Sigfodr",
+          "type": "MELEE",
+          "damage": 15,
+          "staminaCost": 9,
+          "movementAfterAttack": 1,
+          "knockbackTiles": 1,
+          "repeatCount": 3,
+          "rangePattern": [
+            "AAAAA",
+            "AEAAA",
+            "AAAAA"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "prologue_boss",
+      "name": "Unknown Guardian",
+      "tier": "SPECIAL",
+      "maxHealth": 999,
+      "maxStamina": 999,
+      "alertRange": 999,
+      "rewardRank": 0,
+      "sprite": "textures/entities/prologue_boss.png",
+      "abilities": [
+        {
+          "id": "prologue_boss_annihilation",
+          "name": "Annihilation",
+          "type": "RANGED",
+          "damage": 999999,
+          "staminaCost": 0,
+          "rangeRadius": 999,
+          "rangePattern": [
+            "T"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "ownerId": "weapon_destroyer_9000",
+  "displayName": "WeaponDestroyer9000",
+  "entryPoints": [
+    {
+      "id": "default",
+      "conversationId": "offer",
+      "priority": 0
+    }
+  ],
+  "conversations": [
+    {
+      "id": "offer",
+      "openingLines": [
+        {
+          "text": "The dog stares at your weapons with alarming enthusiasm."
+        },
+        {
+          "text": "WeaponDestroyer9000 will devour one weapon and return Soul Points equal to its level."
+        }
+      ],
+      "choice": {
+        "prompt": "Allow WeaponDestroyer9000 to inspect your weapons?",
+        "options": [
+          {
+            "id": "accept",
+            "text": "Choose a weapon",
+            "actions": [
+              {
+                "type": "OPEN_WEAPON_DESTROYER"
+              }
+            ],
+            "lines": [
+              {
+                "text": "WeaponDestroyer9000 appears satisfied."
+              }
+            ]
+          },
+          {
+            "id": "leave",
+            "text": "Leave",
+            "lines": [
+              {
+                "text": "The dog watches your weapons as you leave."
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

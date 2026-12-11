@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "ownerId": "ending_pixie",
+  "displayName": "Pixie",
+  "entryPoints": [
+    {
+      "id": "rechallenge",
+      "conversationId": "rechallenge",
+      "priority": 100,
+      "conditions": [
+        {
+          "type": "FLAG",
+          "id": "ending_odin_defeated",
+          "operator": "EQUALS",
+          "value": "true"
+        }
+      ]
+    },
+    {
+      "id": "first_challenge",
+      "conversationId": "first_challenge",
+      "priority": 0,
+      "conditions": []
+    }
+  ],
+  "conversations": [
+    {
+      "id": "first_challenge",
+      "openingLines": [
+        {
+          "text": "Odin has left the Hall. He waits beyond its boundaries for one final trial."
+        },
+        {
+          "text": "This battle is separate from the Dungeon. Defeat will return you here, and you may challenge him again."
+        },
+        {
+          "text": "Odin will not fight alone. Prepare yourself before accepting his trial."
+        }
+      ],
+      "choice": {
+        "prompt": "Will you challenge Odin?",
+        "options": [
+          {
+            "id": "challenge",
+            "text": "Challenge Odin",
+            "actions": [
+              {
+                "type": "START_ODIN_CHALLENGE"
+              }
+            ]
+          },
+          {
+            "id": "leave",
+            "text": "Not yet",
+            "lines": [
+              {
+                "text": "Odin will wait until you are prepared."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "rechallenge",
+      "openingLines": [
+        {
+          "text": "You have already overcome Odin's final trial, but the path remains open."
+        },
+        {
+          "text": "Defeating him again will not grant another permanent reward."
+        }
+      ],
+      "choice": {
+        "prompt": "Will you challenge Odin again?",
+        "options": [
+          {
+            "id": "challenge",
+            "text": "Rechallenge Odin",
+            "actions": [
+              {
+                "type": "START_ODIN_CHALLENGE"
+              }
+            ]
+          },
+          {
+            "id": "leave",
+            "text": "Leave",
+            "lines": [
+              {
+                "text": "Return whenever you wish to face him again."
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

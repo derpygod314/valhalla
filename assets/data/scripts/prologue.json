@@ -1,0 +1,244 @@
+{
+  "schemaVersion": 1,
+  "id": "prologue",
+  "mapId": "prologue",
+  "steps": [
+    {
+      "id": "setup",
+      "trigger": "MAP_ENTERED",
+      "actions": [
+        {
+          "type": "GIVE_WEAPON",
+          "id": "sword",
+          "amount": 3
+        },
+        {
+          "type": "SPAWN_SPECIAL_ENEMY",
+          "id": "special_soldier",
+          "value": "tutorial_first_soldier",
+          "x": 4,
+          "y": 5
+        },
+        {
+          "type": "SET_ENEMY_AI_PROFILE",
+          "id": "tutorial_first_soldier",
+          "value": "SCRIPTED"
+        },
+        {
+          "type": "SHOW_DIALOG",
+          "id": "mysterious_voice",
+          "value": "enemy_approaching"
+        },
+        {
+          "type": "START_SCRIPTED_BATTLE",
+          "id": "tutorial_first_soldier"
+        },
+        {
+          "type": "LOCK_PLAYER_ACTIONS",
+          "value": "ABILITY:sword_normal"
+        },
+        {
+          "type": "AUTOSAVE"
+        }
+      ],
+      "nextStepId": "first_player_attack"
+    },
+    {
+      "id": "first_player_attack",
+      "trigger": "PLAYER_ABILITY_USED",
+      "triggerId": "sword_normal",
+      "actions": [
+        {
+          "type": "FORCE_ENEMY_ABILITY",
+          "id": "tutorial_first_soldier",
+          "value": "special_soldier_slice"
+        }
+      ],
+      "nextStepId": "second_player_attack"
+    },
+    {
+      "id": "second_player_attack",
+      "trigger": "PLAYER_ABILITY_USED",
+      "triggerId": "sword_normal",
+      "actions": [
+        {
+          "type": "FORCE_ENEMY_ABILITY",
+          "id": "tutorial_first_soldier",
+          "value": "special_soldier_shield_up"
+        },
+        {
+          "type": "SHOW_DIALOG",
+          "id": "mysterious_voice",
+          "value": "status_tutorial"
+        }
+      ],
+      "nextStepId": "third_player_attack"
+    },
+    {
+      "id": "third_player_attack",
+      "trigger": "PLAYER_ABILITY_USED",
+      "triggerId": "sword_normal",
+      "actions": [
+        {
+          "type": "SET_ENEMY_HEALTH",
+          "id": "tutorial_first_soldier",
+          "amount": 8
+        },
+        {
+          "type": "FORCE_ENEMY_MOVE",
+          "id": "tutorial_first_soldier",
+          "amount": 2,
+          "value": "AWAY_FROM_PLAYER"
+        },
+        {
+          "type": "SHOW_DIALOG",
+          "id": "mysterious_voice",
+          "value": "movement_tutorial"
+        },
+        {
+          "type": "UNLOCK_PLAYER_ACTIONS",
+          "value": "MOVE_AND_ABILITY:sword_normal"
+        }
+      ],
+      "nextStepId": "first_soldier_defeated"
+    },
+    {
+      "id": "first_soldier_defeated",
+      "trigger": "ENEMY_DEFEATED",
+      "triggerId": "tutorial_first_soldier",
+      "actions": [
+        {
+          "type": "GIVE_FIXED_WEAPON_DROP",
+          "id": "sword",
+          "amount": 2
+        },
+        {
+          "type": "SHOW_DIALOG",
+          "id": "mysterious_voice",
+          "value": "soldier_defeated"
+        },
+        {
+          "type": "SPAWN_SPECIAL_NPC",
+          "id": "prologue_pixie",
+          "x": 8,
+          "y": 3
+        },
+        {
+          "type": "SHOW_DIALOG",
+          "id": "prologue_pixie",
+          "value": "reveal"
+        },
+        {
+          "type": "OPEN_MERGE_TUTORIAL"
+        }
+      ],
+      "nextStepId": "wait_for_merge"
+    },
+    {
+      "id": "wait_for_merge",
+      "trigger": "WEAPONS_MERGED",
+      "triggerId": "sword",
+      "actions": [
+        {
+          "type": "SPAWN_SPECIAL_ENEMY",
+          "id": "special_soldier",
+          "value": "tutorial_group_1",
+          "x": 6,
+          "y": 4
+        },
+        {
+          "type": "SPAWN_SPECIAL_ENEMY",
+          "id": "special_soldier",
+          "value": "tutorial_group_2",
+          "x": 6,
+          "y": 5
+        },
+        {
+          "type": "SPAWN_SPECIAL_ENEMY",
+          "id": "special_soldier",
+          "value": "tutorial_group_3",
+          "x": 6,
+          "y": 6
+        },
+        {
+          "type": "SET_ENEMY_AI_PROFILE",
+          "id": "tutorial_group_1",
+          "value": "ABILITY_ONLY:special_soldier_slice"
+        },
+        {
+          "type": "SET_ENEMY_AI_PROFILE",
+          "id": "tutorial_group_2",
+          "value": "ABILITY_ONLY:special_soldier_slice"
+        },
+        {
+          "type": "SET_ENEMY_AI_PROFILE",
+          "id": "tutorial_group_3",
+          "value": "ABILITY_ONLY:special_soldier_slice"
+        },
+        {
+          "type": "SHOW_DIALOG",
+          "id": "prologue_pixie",
+          "value": "area_attack"
+        },
+        {
+          "type": "START_SCRIPTED_BATTLE",
+          "id": "tutorial_group"
+        },
+        {
+          "type": "LOCK_PLAYER_ACTIONS",
+          "value": "ABILITY_ALL_ACTIVE:sword_heavy"
+        }
+      ],
+      "nextStepId": "group_defeated"
+    },
+    {
+      "id": "group_defeated",
+      "trigger": "BATTLE_WON",
+      "triggerId": "tutorial_group",
+      "actions": [
+        {
+          "type": "UNLOCK_PLAYER_ACTIONS",
+          "value": "ALL"
+        }
+      ],
+      "nextStepId": "talk_to_pixie_before_boss"
+    },
+    {
+      "id": "talk_to_pixie_before_boss",
+      "trigger": "DIALOG_FINISHED",
+      "triggerId": "boss_warning",
+      "actions": [
+        {
+          "type": "SPAWN_SPECIAL_ENEMY",
+          "id": "prologue_boss",
+          "value": "tutorial_boss",
+          "x": 20,
+          "y": 5
+        },
+        {
+          "type": "SET_ENEMY_AI_PROFILE",
+          "id": "tutorial_boss",
+          "value": "ABILITY_ONLY:prologue_boss_annihilation"
+        },
+        {
+          "type": "START_SCRIPTED_BATTLE",
+          "id": "tutorial_boss"
+        },
+        {
+          "type": "UNLOCK_PLAYER_ACTIONS",
+          "value": "ALL"
+        }
+      ],
+      "nextStepId": "prologue_defeat"
+    },
+    {
+      "id": "prologue_defeat",
+      "trigger": "PLAYER_DEFEATED",
+      "actions": [
+        {
+          "type": "TRANSITION_TO_HALL"
+        }
+      ]
+    }
+  ]
+}

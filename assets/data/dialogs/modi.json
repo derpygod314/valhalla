@@ -1,0 +1,142 @@
+{
+    "schemaVersion": 1,
+    "ownerId": "modi",
+    "displayName": "Modi",
+    "entryPoints": [
+        {
+            "id": "stage_3",
+            "conversationId": "stage_3",
+            "priority": 300,
+            "conditions": [
+                {
+                    "type": "QUEST_STATE",
+                    "id": "magni_quest_3",
+                    "operator": "EQUALS",
+                    "value": "ONGOING"
+                }
+            ]
+        },
+        {
+            "id": "stage_2",
+            "conversationId": "stage_2",
+            "priority": 200,
+            "conditions": [
+                {
+                    "type": "QUEST_STATE",
+                    "id": "magni_quest_2",
+                    "operator": "EQUALS",
+                    "value": "ONGOING"
+                }
+            ]
+        },
+        {
+            "id": "stage_1",
+            "conversationId": "stage_1",
+            "priority": 100,
+            "conditions": [
+                {
+                    "type": "QUEST_STATE",
+                    "id": "magni_quest_1",
+                    "operator": "EQUALS",
+                    "value": "ONGOING"
+                }
+            ]
+        },
+        {
+            "id": "default",
+            "conversationId": "default",
+            "priority": 0
+        }
+    ],
+    "conversations": [
+        {
+            "id": "stage_1",
+            "openingLines": [
+                {
+                    "text": "Magni sent you? Then take this axe back to him."
+                }
+            ],
+            "checkpointActions": [
+                {
+                    "type": "ADD_QUEST_ITEM",
+                    "id": "magnis_axe",
+                    "amount": 1
+                },
+                {
+                    "type": "FULFILL_QUEST",
+                    "id": "magni_quest_1"
+                },
+                {
+                    "type": "DEACTIVATE_DIALOG_NPC"
+                }
+            ],
+            "closingLines": [
+                {
+                    "text": "Tell him I have not forgotten our old battles."
+                }
+            ]
+        },
+        {
+            "id": "stage_2",
+            "openingLines": [
+                {
+                    "text": "You found me again. Magni must still have faith in you."
+                }
+            ],
+            "checkpointActions": [
+                {
+                    "type": "ADD_QUEST_ITEM",
+                    "id": "modis_hammer",
+                    "amount": 1
+                },
+                {
+                    "type": "FULFILL_QUEST",
+                    "id": "magni_quest_2"
+                },
+                {
+                    "type": "DEACTIVATE_DIALOG_NPC"
+                }
+            ],
+            "closingLines": [
+                {
+                    "text": "Take my hammer to him. He will understand."
+                }
+            ]
+        },
+        {
+            "id": "stage_3",
+            "openingLines": [
+                {
+                    "text": "This is the final time our paths must cross for Magni's trial."
+                }
+            ],
+            "checkpointActions": [
+                {
+                    "type": "ADD_QUEST_ITEM",
+                    "id": "gullfaxi",
+                    "amount": 1
+                },
+                {
+                    "type": "FULFILL_QUEST",
+                    "id": "magni_quest_3"
+                },
+                {
+                    "type": "DEACTIVATE_DIALOG_NPC"
+                }
+            ],
+            "closingLines": [
+                {
+                    "text": "Gullfaxi will return with you. Guard that trust well."
+                }
+            ]
+        },
+        {
+            "id": "default",
+            "openingLines": [
+                {
+                    "text": "There is nothing more I can give you here."
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,102 @@
+{
+    "terrains": [
+        {
+            "id": "floor_prologue",
+            "type": "FLOOR",
+            "texture": "textures/terrain/floor_prologue.png",
+            "movementStaminaCost": 1
+        },
+        {
+            "id": "wall_prologue",
+            "type": "WALL",
+            "texture": "textures/terrain/wall_prologue.png",
+            "movementStaminaCost": 0
+        },
+        {
+            "id": "floor_hall",
+            "type": "FLOOR",
+            "texture": "textures/terrain/floor_hall.png",
+            "movementStaminaCost": 1
+        },
+        {
+            "id": "wall_hall",
+            "type": "WALL",
+            "texture": "textures/terrain/wall_hall.png",
+            "movementStaminaCost": 0
+        },
+        {
+            "id": "floor_ending",
+            "type": "FLOOR",
+            "texture": "textures/terrain/floor_ending.png",
+            "movementStaminaCost": 1
+        },
+        {
+            "id": "wall_ending",
+            "type": "WALL",
+            "texture": "textures/terrain/wall_ending.png",
+            "movementStaminaCost": 0
+        },
+        {
+            "id": "floor_default",
+            "type": "FLOOR",
+            "texture": "textures/terrain/floor_default.png",
+            "movementStaminaCost": 1
+        },
+        {
+            "id": "wall_default",
+            "type": "WALL",
+            "texture": "textures/terrain/wall_default.png",
+            "movementStaminaCost": 0
+        },
+        {
+            "id": "floor_rainy",
+            "type": "FLOOR",
+            "texture": "textures/terrain/floor_rainy.png",
+            "movementStaminaCost": 1
+        },
+        {
+            "id": "wall_rainy",
+            "type": "WALL",
+            "texture": "textures/terrain/wall_rainy.png",
+            "movementStaminaCost": 0
+        },
+        {
+            "id": "floor_hot",
+            "type": "FLOOR",
+            "texture": "textures/terrain/floor_hot.png",
+            "movementStaminaCost": 1
+        },
+        {
+            "id": "wall_hot",
+            "type": "WALL",
+            "texture": "textures/terrain/wall_hot.png",
+            "movementStaminaCost": 0
+        },
+        {
+            "id": "puddle",
+            "type": "PUDDLE",
+            "texture": "textures/terrain/puddle.png",
+            "movementStaminaCost": 2
+        },
+        {
+            "id": "scorched_ground",
+            "type": "SCORCHED_GROUND",
+            "texture": "textures/terrain/scorched_ground.png",
+            "movementStaminaCost": 1,
+            "enterEffects": [
+                {
+                    "effectId": "flame",
+                    "amount": 1,
+                    "target": "SELF"
+                }
+            ],
+            "endTurnEffects": [
+                {
+                    "effectId": "flame",
+                    "amount": 1,
+                    "target": "SELF"
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,37 @@
+{
+  "maps": [
+    {
+      "id": "map_1",
+      "name": "Dungeon Map 1",
+      "layout": [
+        "_____",
+        "__R__",
+        "SI4IP",
+        "__R__",
+        "_____"
+      ]
+    },
+    {
+      "id": "map_2",
+      "name": "Dungeon Map 2",
+      "layout": [
+        "_R_R_",
+        "_3I3_",
+        "SL_LP",
+        "_____",
+        "_____"
+      ]
+    },
+    {
+      "id": "map_3",
+      "name": "Dungeon Map 3",
+      "layout": [
+        "_R___",
+        "_I___",
+        "S3___",
+        "_3IP_",
+        "_R___"
+      ]
+    }
+  ]
+}

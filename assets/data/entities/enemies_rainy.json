@@ -1,0 +1,207 @@
+{
+    "biome": "rainy",
+    "enemies": [
+        {
+            "id": "slime",
+            "name": "Slime",
+            "tier": "NORMAL",
+            "biome": "rainy",
+            "maxHealth": 38,
+            "maxStamina": 2,
+            "alertRange": 2,
+            "rewardRank": 1,
+            "sprite": "textures/entities/slime.png",
+            "eliteSprite": "textures/entities/slime_elite.png",
+            "abilities": [
+                {
+                    "id": "slime_squish",
+                    "name": "Squish",
+                    "type": "MELEE",
+                    "damage": 4,
+                    "staminaCost": 1,
+                    "effects": [
+                        {
+                            "effectId": "fragile",
+                            "amount": 1,
+                            "target": "TARGET"
+                        }
+                    ],
+                    "rangePattern": [
+                        "AAA",
+                        "AEA",
+                        "AAA"
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "kraken",
+            "name": "Kraken",
+            "tier": "NORMAL",
+            "biome": "rainy",
+            "maxHealth": 33,
+            "maxStamina": 3,
+            "alertRange": 2,
+            "rewardRank": 1,
+            "sprite": "textures/entities/kraken.png",
+            "eliteSprite": "textures/entities/kraken_elite.png",
+            "abilities": [
+                {
+                    "id": "kraken_tentacle_attack",
+                    "name": "Tentacle Attack",
+                    "type": "MELEE",
+                    "damage": 5,
+                    "staminaCost": 1,
+                    "rangePattern": [
+                        "AUAUA",
+                        "UAAAU",
+                        "AAEAA",
+                        "UAAAU",
+                        "AUAUA"
+                    ]
+                },
+                {
+                    "id": "kraken_ink_splash",
+                    "name": "Ink Splash",
+                    "type": "MELEE",
+                    "damage": 4,
+                    "staminaCost": 1,
+                    "effects": [
+                        {
+                            "effectId": "weakness",
+                            "amount": 1,
+                            "target": "TARGET"
+                        }
+                    ],
+                    "rangePattern": [
+                        "UAA",
+                        "EAA",
+                        "UAA"
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "necromancer",
+            "name": "Necromancer",
+            "tier": "NORMAL",
+            "biome": "rainy",
+            "maxHealth": 21,
+            "maxStamina": 2,
+            "alertRange": 2,
+            "rewardRank": 1,
+            "sprite": "textures/entities/necromancer.png",
+            "eliteSprite": "textures/entities/necromancer_elite.png",
+            "abilities": [
+                {
+                    "id": "necromancer_magic",
+                    "name": "Magic",
+                    "type": "RANGED",
+                    "damage": 5,
+                    "staminaCost": 2,
+                    "rangeRadius": 3,
+                    "visualEffect": "STAFF_NORMAL",
+                    "rangePattern": [
+                        "UAU",
+                        "ATA",
+                        "UAU"
+                    ]
+                },
+                {
+                    "id": "necromancer_summon",
+                    "name": "Summon",
+                    "type": "ENHANCEMENT",
+                    "damage": 0,
+                    "staminaCost": 2,
+                    "summons": [
+                        {
+                            "enemyId": "skeleton",
+                            "amount": 1,
+                            "placement": "FACING_TILE",
+                            "maximumActive": 2
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "frost_jotunn",
+            "name": "Frost Jotunn",
+            "tier": "BOSS",
+            "biome": "rainy",
+            "maxHealth": 140,
+            "maxStamina": 5,
+            "alertRange": 2,
+            "rewardRank": 3,
+            "sprite": "textures/entities/frost_jotunn.png",
+            "abilities": [
+                {
+                    "id": "frost_jotunn_hammer_smash",
+                    "name": "Hammer Smash",
+                    "type": "MELEE",
+                    "damage": 9,
+                    "staminaCost": 2,
+                    "rangePattern": [
+                        "UUAU",
+                        "EAAA",
+                        "UUAU"
+                    ]
+                },
+                {
+                    "id": "frost_jotunn_frosty_skin",
+                    "name": "Frosty Skin",
+                    "type": "MELEE",
+                    "damage": 7,
+                    "staminaCost": 4,
+                    "effects": [
+                        {
+                            "effectId": "weakness",
+                            "amount": 1,
+                            "target": "TARGET"
+                        },
+                        {
+                            "effectId": "fragile",
+                            "amount": 1,
+                            "target": "TARGET"
+                        }
+                    ],
+                    "rangePattern": [
+                        "AAAAA",
+                        "AAAAA",
+                        "AAEAA",
+                        "AAAAA",
+                        "AAAAA"
+                    ]
+                },
+                {
+                    "id": "frost_jotunn_icy_breath",
+                    "name": "Icy Breath",
+                    "type": "MELEE",
+                    "damage": 8,
+                    "staminaCost": 5,
+                    "effects": [
+                        {
+                            "effectId": "stun",
+                            "amount": 1,
+                            "target": "TARGET"
+                        },
+                        {
+                            "effectId": "fragile",
+                            "amount": 1,
+                            "target": "TARGET"
+                        }
+                    ],
+                    "rangePattern": [
+                        "UUUA",
+                        "UUAU",
+                        "UAUU",
+                        "EAAA",
+                        "UAUU",
+                        "UUAU",
+                        "UUUA"
+                    ]
+                }
+            ]
+        }
+    ]
+}

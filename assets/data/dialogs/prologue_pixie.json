@@ -1,0 +1,53 @@
+{
+    "schemaVersion": 1,
+    "ownerId": "prologue_pixie",
+    "displayName": "Pixie",
+    "entryPoints": [
+        {
+            "id": "default",
+            "conversationId": "reveal",
+            "priority": 0
+        }
+    ],
+    "conversations": [
+        {
+            "id": "reveal",
+            "openingLines": [
+                {
+                    "text": "The mysterious voice belongs to a tiny Pixie hovering nearby."
+                },
+                {
+                    "text": "That was not bad! But carrying two Swords separately is wasteful."
+                },
+                {
+                    "text": "Open the Inventory and merge your level-3 Sword with the level-2 Sword."
+                }
+            ]
+        },
+        {
+            "id": "area_attack",
+            "openingLines": [
+                {
+                    "text": "Three more Soldiers are approaching together."
+                },
+                {
+                    "text": "Your Sword is now strong enough to unlock its second ability."
+                },
+                {
+                    "text": "Aim Heavy Attack so all three Soldiers are inside its affected area."
+                }
+            ]
+        },
+        {
+            "id": "boss_warning",
+            "openingLines": [
+                {
+                    "text": "Something much stronger is coming."
+                },
+                {
+                    "text": "You cannot win this fight. Remember what you learned."
+                }
+            ]
+        }
+    ]
+}

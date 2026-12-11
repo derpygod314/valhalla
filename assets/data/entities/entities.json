@@ -1,0 +1,164 @@
+{
+    "entities": [
+        {
+            "id": "test_normal",
+            "name": "Test Normal",
+            "tier": "NORMAL",
+            "maxHealth": 30,
+            "maxStamina": 3,
+            "alertRange": 2,
+            "rewardRank": 1,
+            "abilities": [
+                {
+                    "id": "test_normal_stomp",
+                    "name": "Stomp",
+                    "type": "MELEE",
+                    "damage": 5,
+                    "staminaCost": 1,
+                    "movementBeforeAttack": 0,
+                    "knockbackTiles": 0,
+                    "effectId": "",
+                    "effectAmount": 0,
+                    "rangePattern": [
+                        "AAA",
+                        "AEA",
+                        "AAA"
+                    ]
+                },
+                {
+                    "id": "test_normal_rush",
+                    "name": "Rush",
+                    "type": "MELEE",
+                    "damage": 5,
+                    "staminaCost": 2,
+                    "movementBeforeAttack": 2,
+                    "knockbackTiles": 0,
+                    "effectId": "",
+                    "effectAmount": 0,
+                    "rangePattern": [
+                        "AAU",
+                        "EAA",
+                        "AAU"
+                    ]
+                },
+                {
+                    "id": "test_normal_anger",
+                    "name": "Anger",
+                    "type": "ENHANCEMENT",
+                    "damage": 0,
+                    "staminaCost": 1,
+                    "movementBeforeAttack": 0,
+                    "effectId": "strengthen",
+                    "effectAmount": 1,
+                    "rangePattern": []
+                }
+            ]
+        },
+        {
+            "id": "test_elite",
+            "name": "Test Elite",
+            "tier": "ELITE",
+            "maxHealth": 30,
+            "maxStamina": 3,
+            "alertRange": 2,
+            "rewardRank": 2,
+            "abilities": [
+                {
+                    "id": "test_elite_stomp",
+                    "name": "Stomp",
+                    "type": "MELEE",
+                    "damage": 5,
+                    "staminaCost": 1,
+                    "movementBeforeAttack": 0,
+                    "effectId": "",
+                    "effectAmount": 0,
+                    "rangePattern": [
+                        "AAA",
+                        "AEA",
+                        "AAA"
+                    ]
+                },
+                {
+                    "id": "test_elite_rush",
+                    "name": "Rush",
+                    "type": "MELEE",
+                    "damage": 5,
+                    "staminaCost": 2,
+                    "movementBeforeAttack": 2,
+                    "knockbackTiles": 0,
+                    "effectId": "",
+                    "effectAmount": 0,
+                    "rangePattern": [
+                        "AAU",
+                        "EAA",
+                        "AAU"
+                    ]
+                },
+                {
+                    "id": "test_elite_anger",
+                    "name": "Anger",
+                    "type": "ENHANCEMENT",
+                    "damage": 0,
+                    "staminaCost": 1,
+                    "movementBeforeAttack": 0,
+                    "effectId": "strengthen",
+                    "effectAmount": 1,
+                    "rangePattern": []
+                }
+            ]
+        },
+        {
+            "id": "test_boss",
+            "name": "Test Boss",
+            "tier": "BOSS",
+            "maxHealth": 30,
+            "maxStamina": 3,
+            "alertRange": 2,
+            "rewardRank": 3,
+            "abilities": [
+                {
+                    "id": "test_boss_stomp",
+                    "name": "Stomp",
+                    "type": "MELEE",
+                    "damage": 5,
+                    "staminaCost": 1,
+                    "movementBeforeAttack": 0,
+                    "effectId": "",
+                    "effectAmount": 0,
+                    "rangePattern": [
+                        "AAA",
+                        "AEA",
+                        "AAA"
+                    ]
+                },
+                {
+                    "id": "test_boss_rush",
+                    "name": "Rush",
+                    "type": "MELEE",
+                    "damage": 5,
+                    "staminaCost": 2,
+                    "movementBeforeAttack": 2,
+                    "knockbackTiles": 0,
+                    "effectId": "",
+                    "effectAmount": 0,
+                    "rangePattern": [
+                        "AAU",
+                        "EAA",
+                        "AAU"
+                    ]
+                },
+                {
+                    "id": "test_boss_anger",
+                    "name": "Anger",
+                    "type": "ENHANCEMENT",
+                    "damage": 0,
+                    "staminaCost": 1,
+                    "movementBeforeAttack": 0,
+                    "effectId": "strengthen",
+                    "effectAmount": 1,
+                    "rangePattern": []
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,298 @@
+{
+    "rooms": [
+        {
+            "id": "starting_room_1",
+            "type": "STARTING",
+            "exitShape": "SINGLE",
+            "rotationAllowed": false,
+            "tiles": [
+                "wwwwww",
+                "wfffff",
+                "wfffff",
+                "wffsfx",
+                "wfffff",
+                "wfffff",
+                "wwwwww"
+            ]
+        },
+        {
+            "id": "portal_room_1",
+            "type": "PORTAL",
+            "exitShape": "SINGLE",
+            "rotationAllowed": false,
+            "tiles": [
+                "wwwwww",
+                "fffffw",
+                "ffffgw",
+                "xfbfpw",
+                "ffffgw",
+                "fffffw",
+                "wwwwww"
+            ]
+        },
+        {
+            "id": "reward_room_chests",
+            "type": "REWARD",
+            "exitShape": "SINGLE",
+            "rotationAllowed": true,
+            "tiles": [
+                "wwwwww",
+                "wffcff",
+                "wfffff",
+                "wcfffx",
+                "wfffff",
+                "wffcff",
+                "wwwwww"
+            ]
+        },
+        {
+            "id": "reward_room_npc",
+            "type": "REWARD",
+            "exitShape": "SINGLE",
+            "rotationAllowed": true,
+            "tiles": [
+                "wwwwww",
+                "wfffff",
+                "wfffff",
+                "wnfffx",
+                "wfffff",
+                "wfffff",
+                "wwwwww"
+            ]
+        },
+        {
+            "id": "reward_room_enemy1",
+            "type": "REWARD",
+            "exitShape": "SINGLE",
+            "rotationAllowed": true,
+            "tiles": [
+                "wwwwwww",
+                "wffefff",
+                "wffwfff",
+                "wgfwfff",
+                "wwwwffx",
+                "wcfwfff",
+                "wffwfff",
+                "wffefff",
+                "wwwwwww"
+            ]
+        },
+        {
+            "id": "reward_room_enemy2",
+            "type": "REWARD",
+            "exitShape": "SINGLE",
+            "rotationAllowed": true,
+            "tiles": [
+                "wwwwwww",
+                "wfflfff",
+                "wffwfff",
+                "wgfwfff",
+                "wwwwffx",
+                "wnfwfff",
+                "wffwfff",
+                "wffefff",
+                "wwwwwww"
+            ]
+        },
+        {
+            "id": "enemy_i_1",
+            "type": "ENEMY",
+            "exitShape": "I",
+            "rotationAllowed": true,
+            "tiles": [
+                "wwwwwwwwwwwwwwwww",
+                "wffffffffffwffffw",
+                "wffffffffffwffffw",
+                "wffefffffffwffffw",
+                "wffffffffffwffffw",
+                "wffffffffffwffffw",
+                "wffffwfffffwffffw",
+                "wffffwfffffwffffw",
+                "xffffwffeffwffffx",
+                "wffffwfffffwffffw",
+                "wffffwfffffwffffw",
+                "wffffwffffffffffw",
+                "wffffwffffffffffw",
+                "wffffwfffffffeffw",
+                "wffffwffffffffffw",
+                "wffffwffffffffffw",
+                "wwwwwwwwwwwwwwwww"
+            ]
+        },
+        {
+            "id": "enemy_i_2",
+            "type": "ENEMY",
+            "exitShape": "I",
+            "rotationAllowed": true,
+            "tiles": [
+                "wwwwwwwwwwwwwwwww",
+                "wfffffffffffffffw",
+                "wfffffffffffffffw",
+                "wffeffffffffffffw",
+                "wfffffffffffffffw",
+                "wffffwwflfwwffffw",
+                "wffffwfffffwffffw",
+                "wffffwfffffwffffw",
+                "xffffwffgffwffffx",
+                "wffffwfffffwffffw",
+                "wffffwfffffwffffw",
+                "wffffwwflfwwffffw",
+                "wfffffffffffffffw",
+                "wffffffffffffeffw",
+                "wfffffffffffffffw",
+                "wfffffffffffffffw",
+                "wwwwwwwwwwwwwwwww"
+            ]
+        },
+        {
+            "id": "enemy_l_1",
+            "type": "ENEMY",
+            "exitShape": "L",
+            "rotationAllowed": true,
+            "tiles": [
+                "wwwwwwwwxwwwwwwww",
+                "wfffffffffffffffw",
+                "wfffefffffffffffw",
+                "wfflfffffffffeffw",
+                "wfefffffffffffffw",
+                "wffffwwflfwwffffw",
+                "wffffwfffffwffffw",
+                "wffffwfffffwffffw",
+                "xffffwffgffwffffw",
+                "wffffwfffffwffffw",
+                "wffffwfffffwffffw",
+                "wffffwwflfwwffffw",
+                "wfffffffffffffffw",
+                "wffefffffffffeffw",
+                "wfffffffffffffffw",
+                "wfffffffffffffffw",
+                "wwwwwwwwwwwwwwwww"
+            ]
+        },
+        {
+            "id": "enemy_l_2",
+            "type": "ENEMY",
+            "exitShape": "L",
+            "rotationAllowed": true,
+            "tiles": [
+                "wwwwwwwwxwwwwwwww",
+                "wwfffffffffffffww",
+                "wfwfffffffffffffw",
+                "wffwffffffffffffw",
+                "wfffwfffefffffffw",
+                "wffffwfffffwffffw",
+                "wfffffwfffwwffffw",
+                "wffffffwcwffffffw",
+                "xfffeffcwcfeffffw",
+                "wffffffwcwffffffw",
+                "wfffffwfffwfffffw",
+                "wffffwfffffwffffw",
+                "wfffffffffffffffw",
+                "wfffffffefffffffw",
+                "wfffffffffffffffw",
+                "wwfffffffffffffww",
+                "wwwwwwwwwwwwwwwww"
+            ]
+        },
+        {
+            "id": "enemy_3_1",
+            "type": "ENEMY",
+            "exitShape": "THREE",
+            "rotationAllowed": true,
+            "tiles": [
+                "wwwwwwwwwwwwwwwww",
+                "wfffffffcfffffffw",
+                "wfffffffffffffffw",
+                "wffefffffffffeffw",
+                "wfffffffffffffffw",
+                "wfffffffffffffffw",
+                "wffffwfffffwffffw",
+                "wffffwffeffwffffw",
+                "xffffwfffffwffffx",
+                "wffffwfffffwffffw",
+                "wffffwfffffwffffw",
+                "wffffwfffffwffffw",
+                "wffffwfffffwffffw",
+                "wffffwfffffwffffw",
+                "wffffwfffffwffffw",
+                "wffffwfffffwffffw",
+                "wwwwwwwwxwwwwwwww"
+            ]
+        },
+        {
+            "id": "enemy_3_2",
+            "type": "ENEMY",
+            "exitShape": "THREE",
+            "rotationAllowed": true,
+            "tiles": [
+                "wwwwwwwwwwwwwwwww",
+                "wffnffffgffffnffw",
+                "wfffffffffffffffw",
+                "wfffeffffffffeffw",
+                "wfffffffllffffffw",
+                "wfffffffffffffffw",
+                "wwwwwwffffwwwwwww",
+                "wfffffffffffffffw",
+                "xffffffffeffffffx",
+                "wfffffffffffffffw",
+                "wwwwwfffffffwwwww",
+                "wfffffffffffffffw",
+                "wfffffwfffwfffffw",
+                "wffeffwfffwffeffw",
+                "wfffffwfffwfffffw",
+                "wcffffwfffwffffcw",
+                "wwwwwwwwxwwwwwwww"
+            ]
+        },
+        {
+            "id": "enemy_4_1",
+            "type": "ENEMY",
+            "exitShape": "FOUR",
+            "rotationAllowed": true,
+            "tiles": [
+                "wwwwwwwwxwwwwwwww",
+                "wffffffffffwffffw",
+                "wffffffffffwffffw",
+                "wffefffffffwffffw",
+                "wffffffffffwffffw",
+                "wffffffffffwffffw",
+                "wffffwffeffwffffw",
+                "wffffwfffffwffffw",
+                "xffffwffcffwffffx",
+                "wffffwfffffwffffw",
+                "wffffwffeffwffffw",
+                "wffffwffffffffffw",
+                "wffffwffffffffffw",
+                "wffffwfffffffeffw",
+                "wffffwffffffffffw",
+                "wffffwffffffffffw",
+                "wwwwwwwwxwwwwwwww"
+            ]
+        },
+        {
+            "id": "enemy_4_2",
+            "type": "ENEMY",
+            "exitShape": "FOUR",
+            "rotationAllowed": true,
+            "tiles": [
+                "wwwwwwwwxwwwwwwww",
+                "wcfffffffffffffcw",
+                "wffffffwfwffffffw",
+                "wffefffwfwfffeffw",
+                "wffffffwfwffffffw",
+                "wffffffwfwffffffw",
+                "wffffffwfwffffffw",
+                "wfwwwwwwfwwwwwwfw",
+                "xffffffflfffffffx",
+                "wfwwwwwwfwwwwwwfw",
+                "wffffffwfwffffffw",
+                "wffffffwfwffffffw",
+                "wffffffwfwffffffw",
+                "wffefffwfwfffeffw",
+                "wffffffwfwffffffw",
+                "wcfffffffffffffcw",
+                "wwwwwwwwxwwwwwwww"
+            ]
+        }
+    ]
+}

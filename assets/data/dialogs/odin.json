@@ -1,0 +1,201 @@
+{
+  "schemaVersion": 1,
+  "ownerId": "odin",
+  "displayName": "Odin",
+  "entryPoints": [
+    {
+      "id": "complete_main_quest_3",
+      "conversationId": "complete_main_quest_3",
+      "priority": 330,
+      "conditions": [
+        {
+          "type": "QUEST_STATE",
+          "id": "main_quest_3",
+          "operator": "EQUALS",
+          "value": "FULFILLED"
+        }
+      ]
+    },
+    {
+      "id": "complete_main_quest_2",
+      "conversationId": "complete_main_quest_2_and_grant_3",
+      "priority": 320,
+      "conditions": [
+        {
+          "type": "QUEST_STATE",
+          "id": "main_quest_2",
+          "operator": "EQUALS",
+          "value": "FULFILLED"
+        }
+      ]
+    },
+    {
+      "id": "complete_main_quest_1",
+      "conversationId": "complete_main_quest_1_and_grant_2",
+      "priority": 310,
+      "conditions": [
+        {
+          "type": "QUEST_STATE",
+          "id": "main_quest_1",
+          "operator": "EQUALS",
+          "value": "FULFILLED"
+        }
+      ]
+    },
+    {
+      "id": "grant_main_quest_1",
+      "conversationId": "grant_main_quest_1",
+      "priority": 200,
+      "conditions": [
+        {
+          "type": "QUEST_STATE",
+          "id": "main_quest_1",
+          "operator": "EQUALS",
+          "value": "LOCKED"
+        }
+      ]
+    },
+    {
+      "id": "default",
+      "conversationId": "default",
+      "priority": 0
+    }
+  ],
+  "conversations": [
+    {
+      "id": "grant_main_quest_1",
+      "openingLines": [
+        {
+          "text": "You survived the guardian's trial. That is more than most who enter this Hall can claim."
+        },
+        {
+          "text": "Do not mistake survival for victory. The Dungeon beneath us is a trial without end, and it changes whenever a warrior descends."
+        },
+        {
+          "text": "Enter the Dungeon and clear its first floor. Return to me when the deed is done."
+        }
+      ],
+      "endActions": [
+        {
+          "type": "GRANT_QUEST",
+          "id": "main_quest_1"
+        },
+        {
+          "type": "AUTOSAVE"
+        }
+      ]
+    },
+    {
+      "id": "complete_main_quest_1_and_grant_2",
+      "openingLines": [
+        {
+          "text": "You have returned from the first floor. The Dungeon has tested you, and you remain standing."
+        }
+      ],
+      "checkpointActions": [
+        {
+          "type": "COMPLETE_QUEST",
+          "id": "main_quest_1"
+        },
+        {
+          "type": "ADD_SOUL_POINTS",
+          "amount": 10
+        },
+        {
+          "type": "GRANT_QUEST",
+          "id": "main_quest_2"
+        }
+      ],
+      "closingLines": [
+        {
+          "text": "Take these 10 Soul Points. Strength alone will not carry you forever, but it is a useful beginning."
+        },
+        {
+          "text": "Your next trial has already begun. Descend again and clear the second floor."
+        },
+        {
+          "text": "The creatures below will grow stronger as you climb. Adapt, or the Hall will receive you in defeat."
+        }
+      ],
+      "endActions": [
+        {
+          "type": "AUTOSAVE"
+        }
+      ]
+    },
+    {
+      "id": "complete_main_quest_2_and_grant_3",
+      "openingLines": [
+        {
+          "text": "The second floor has fallen. You are beginning to understand the rhythm of the Dungeon."
+        }
+      ],
+      "checkpointActions": [
+        {
+          "type": "COMPLETE_QUEST",
+          "id": "main_quest_2"
+        },
+        {
+          "type": "ADD_SOUL_POINTS",
+          "amount": 20
+        },
+        {
+          "type": "GRANT_QUEST",
+          "id": "main_quest_3"
+        }
+      ],
+      "closingLines": [
+        {
+          "text": "Take these 20 Soul Points. Do not allow the reward to make you careless."
+        },
+        {
+          "text": "One more trial awaits. Reach the third floor and defeat its guardian."
+        },
+        {
+          "text": "Return afterward. There are truths about this place that should not be spoken before you are ready to hear them."
+        }
+      ],
+      "endActions": [
+        {
+          "type": "AUTOSAVE"
+        }
+      ]
+    },
+    {
+      "id": "complete_main_quest_3",
+      "openingLines": [
+        {
+          "text": "You have cleared the third floor. Few reach so far, and fewer still return with their resolve intact."
+        }
+      ],
+      "checkpointActions": [
+        {
+          "type": "COMPLETE_QUEST",
+          "id": "main_quest_3"
+        },
+        {
+          "type": "ADD_SOUL_POINTS",
+          "amount": 30
+        }
+      ],
+      "closingLines": [
+        {
+          "text": "Take these 30 Soul Points. The path below remains endless, but you no longer walk it as an untested soul."
+        }
+      ],
+      "endActions": [
+        {
+          "type": "AUTOSAVE"
+        }
+      ]
+    },
+    {
+      "id": "default",
+      "openingLines": [
+        {
+          "text": "The Dungeon waits below. Prepare yourself before you descend again."
+        }
+      ]
+    }
+  ]
+}

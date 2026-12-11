@@ -1,0 +1,57 @@
+{
+    "maps": [
+        {
+            "id": "prologue",
+            "name": "Prologue",
+            "terrainSet": "PROLOGUE",
+            "rows": [
+                "wwwwwwwwwwwwwwwwwwwwwwwww",
+                "wfffffffwfffffffwfffffffw",
+                "wfffffffwfffffffwfffffffw",
+                "wfffffffwfffffffwfffffffw",
+                "wfffffffffffffffffffffffw",
+                "wffsffffffffffffffffffffx",
+                "wfffffffffffffffffffffffw",
+                "wfffffffwfffffffwfffffffw",
+                "wfffffffwfffffffwfffffffw",
+                "wfffffffwfffffffwfffffffw",
+                "wwwwwwwwwwwwwwwwwwwwwwwww"
+            ]
+        },
+        {
+            "id": "hall",
+            "name": "Hall",
+            "terrainSet": "WOOD",
+            "rows": [
+                "wwwwwwwwwwwwwwwwwww",
+                "wfffffffffffffffffw",
+                "wffnfffftffffuffffw",
+                "wfffffffffffffffffw",
+                "wfffmfffffffffjfffw",
+                "wfffffffffffffffffw",
+                "wffffffffsffffffffw",
+                "wfffffffffffffffffw",
+                "wffffffffffffffpffw",
+                "wfffffffffffffffffw",
+                "wwwwwwwwwwwwwwwwwww"
+            ]
+        },
+        {
+            "id": "ending",
+            "name": "Final Trial",
+            "terrainSet": "ENDING",
+            "rows": [
+                "wwwwwwwwwwwwwwwww",
+                "wfffffffffffffffw",
+                "wfffffffffffffffw",
+                "wfffffffffffffffw",
+                "wffffffoffffffffw",
+                "wfffffffffffffffw",
+                "wfffffffffffffffw",
+                "wffffffsffffffffw",
+                "wfffffffffffffffw",
+                "wwwwwwwwwwwwwwwww"
+            ]
+        }
+    ]
+}

@@ -1,0 +1,30 @@
+{
+    "schemaVersion": 1,
+    "terrainCatalog": "data/biomes/terrains.json",
+    "specialEnemyCatalog": "data/entities/enemies_special.json",
+    "prologueScript": "data/scripts/prologue.json",
+    "endingScript": "data/scripts/ending.json",
+    "biomes": [
+        {
+            "id": "default",
+            "roomCatalog": "data/rooms/room_structures_default.json",
+            "enemyCatalog": "data/entities/enemies_default.json",
+            "floorTerrainId": "floor_default",
+            "wallTerrainId": "wall_default"
+        },
+        {
+            "id": "rainy",
+            "roomCatalog": "data/rooms/room_structures_rainy.json",
+            "enemyCatalog": "data/entities/enemies_rainy.json",
+            "floorTerrainId": "floor_rainy",
+            "wallTerrainId": "wall_rainy"
+        },
+        {
+            "id": "hot",
+            "roomCatalog": "data/rooms/room_structures_hot.json",
+            "enemyCatalog": "data/entities/enemies_hot.json",
+            "floorTerrainId": "floor_hot",
+            "wallTerrainId": "wall_hot"
+        }
+    ]
+}

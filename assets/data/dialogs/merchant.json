@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "ownerId": "merchant",
+  "displayName": "Merchant",
+  "entryPoints": [
+    {
+      "id": "default",
+      "conversationId": "shop_offer",
+      "priority": 0
+    }
+  ],
+  "conversations": [
+    {
+      "id": "shop_offer",
+      "openingLines": [
+        {
+          "text": "A customer! Or perhaps merely someone who has not yet realized they are a customer."
+        },
+        {
+          "text": "I carry weapons, potions, and runes. Everything is genuine enough to survive the sale."
+        }
+      ],
+      "choice": {
+        "prompt": "Would you like to see the available goods?",
+        "options": [
+          {
+            "id": "shop",
+            "text": "Enter the shop",
+            "actions": [
+              {
+                "type": "OPEN_MERCHANT_SHOP"
+              }
+            ],
+            "lines": [
+              {
+                "text": "Take your time. Soul Points spend just as well slowly as they do quickly."
+              }
+            ]
+          },
+          {
+            "id": "leave",
+            "text": "Leave",
+            "lines": [
+              {
+                "text": "Very well. The Dungeon may yet teach you the value of preparation."
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

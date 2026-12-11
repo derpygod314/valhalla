@@ -1,0 +1,65 @@
+{
+    "schemaVersion": 1,
+    "ownerId": "hall_guide_pixie",
+    "displayName": "Pixie",
+    "entryPoints": [
+        {
+            "id": "default",
+            "conversationId": "take_odins_quest",
+            "priority": 0
+        }
+    ],
+    "conversations": [
+        {
+            "id": "take_odins_quest",
+            "openingLines": [
+                {
+                    "text": "You are awake! That means the guardian did not finish you completely."
+                },
+                {
+                    "text": "This is the Hall. Warriors return here when the Dungeon defeats them."
+                },
+                {
+                    "text": "Speak with Odin first. He has a task for anyone willing to challenge the Dungeon."
+                }
+            ],
+            "endActions": [
+                {
+                    "type": "SET_FLAG",
+                    "id": "hall_pixie_intro_shown",
+                    "value": "true"
+                },
+                {
+                    "type": "AUTOSAVE"
+                }
+            ]
+        },
+        {
+            "id": "enter_dungeon",
+            "openingLines": [
+                {
+                    "text": "Odin has given you your first quest."
+                },
+                {
+                    "text": "Use the portal in the Hall to enter the Dungeon. Choose a blessing if you have unlocked one, then begin your run."
+                },
+                {
+                    "text": "I have taught you everything you need for now. Good luck!"
+                }
+            ],
+            "endActions": [
+                {
+                    "type": "SET_FLAG",
+                    "id": "hall_pixie_guidance_complete",
+                    "value": "true"
+                },
+                {
+                    "type": "DEACTIVATE_DIALOG_NPC"
+                },
+                {
+                    "type": "AUTOSAVE"
+                }
+            ]
+        }
+    ]
+}

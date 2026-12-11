@@ -1,0 +1,56 @@
+{
+    "schemaVersion": 1,
+    "ownerId": "pixie2",
+    "displayName": "Pixie",
+    "entryPoints": [
+        {
+            "id": "default",
+            "conversationId": "ring_offer",
+            "priority": 0
+        }
+    ],
+    "conversations": [
+        {
+            "id": "ring_offer",
+            "openingLines": [
+                {
+                    "text": "The Pixie holds up a small ring that glimmers like clear water."
+                },
+                {
+                    "text": "This ring will protect you from difficult terrain for the rest of this run."
+                }
+            ],
+            "choice": {
+                "prompt": "Accept the terrain-negation ring?",
+                "options": [
+                    {
+                        "id": "accept",
+                        "text": "Accept the ring",
+                        "actions": [
+                            {
+                                "type": "GRANT_TERRAIN_RING"
+                            },
+                            {
+                                "type": "AUTOSAVE"
+                            }
+                        ],
+                        "lines": [
+                            {
+                                "text": "The ring settles around your finger. Puddles and scorched ground will no longer hinder you during this run."
+                            }
+                        ]
+                    },
+                    {
+                        "id": "leave",
+                        "text": "Leave",
+                        "lines": [
+                            {
+                                "text": "The Pixie keeps the ring. Perhaps another traveler will need it."
+                            }
+                        ]
+                    }
+                ]
+            }
+        }
+    ]
+}
